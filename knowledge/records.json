@@ -1,0 +1,3169 @@
+[
+  {
+    "id": "public.analects-study",
+    "concept_id": "public.analects-study",
+    "domain": "classics",
+    "tradition": "The Analects",
+    "author": "Confucius",
+    "source_type": "classical_primary",
+    "publication_title": "The Analects",
+    "source_reference": "Book 1, chapter 1",
+    "source_url": "https://www.gutenberg.org/cache/epub/3330/pg3330-images.html",
+    "localized_terms": {
+      "ja": [
+        "論語",
+        "孔子",
+        "学習",
+        "学び"
+      ],
+      "en": [
+        "Analects",
+        "Confucius",
+        "learning",
+        "study",
+        "wisdom"
+      ]
+    },
+    "title": {
+      "ja": "論語の学び",
+      "en": "Learning in the Analects"
+    },
+    "summary": {
+      "ja": "冒頭では、学んだことを繰り返し実践する喜びと、遠方の友を迎える喜びが語られます。",
+      "en": "The opening connects repeated learning with joy and welcomes friends arriving from afar."
+    },
+    "definition": {
+      "ja": "冒頭では、学んだことを繰り返し実践する喜びと、遠方の友を迎える喜びが語られます。",
+      "en": "The opening connects repeated learning with joy and welcomes friends arriving from afar."
+    },
+    "historical_context": {
+      "ja": "参照先は古典の英訳です。成立時期や解釈には諸説あります。",
+      "en": "The link provides an English translation of a classical text. Interpretations vary."
+    },
+    "interpretation": {
+      "ja": "学びを一人で知識を蓄えることに限らず、実践や交流と結びつけて考えられます。",
+      "en": "Learning can be understood as practice that also grows through meeting others."
+    },
+    "application": {
+      "ja": "今日学んだことを一つ試し、気づきを誰かと話してみましょう。",
+      "en": "Try one thing you learned today and discuss what happened with someone."
+    },
+    "limitations": {
+      "ja": "現代の教育方法の効果を実証する文章ではありません。",
+      "en": "The passage does not establish the effectiveness of a modern teaching method."
+    },
+    "verification_status": "passage_checked",
+    "license_information": "New explanatory text drafted for this public edition. Linked editions have separate terms."
+  },
+  {
+    "id": "public.tao-water",
+    "concept_id": "public.tao-water",
+    "domain": "classics",
+    "tradition": "Tao Teh King",
+    "author": "Laozi",
+    "source_type": "classical_primary",
+    "publication_title": "Tao Teh King",
+    "source_reference": "Chapter 8",
+    "source_url": "https://www.gutenberg.org/cache/epub/216/pg216-images.html",
+    "localized_terms": {
+      "ja": [
+        "老子",
+        "道徳経",
+        "水",
+        "無争"
+      ],
+      "en": [
+        "Laozi",
+        "Tao",
+        "water",
+        "wisdom"
+      ]
+    },
+    "title": {
+      "ja": "道徳経の水の比喩",
+      "en": "Water in the Tao Teh King"
+    },
+    "summary": {
+      "ja": "第8章は、水がさまざまなものを助け、人が嫌う低い場所にとどまる姿を描きます。",
+      "en": "Chapter 8 describes water benefiting things and settling in low places without competing."
+    },
+    "definition": {
+      "ja": "第8章は、水がさまざまなものを助け、人が嫌う低い場所にとどまる姿を描きます。",
+      "en": "Chapter 8 describes water benefiting things and settling in low places without competing."
+    },
+    "historical_context": {
+      "ja": "参照先は古典の英訳です。成立時期や解釈には諸説あります。",
+      "en": "The link provides an English translation of a classical text. Interpretations vary."
+    },
+    "interpretation": {
+      "ja": "役立つことと、自分の優位を示さないことの関係を考える手がかりになります。",
+      "en": "The image invites reflection on helping others without seeking a superior position."
+    },
+    "application": {
+      "ja": "共同作業で目立たない支援を一つ選び、相手に必要か確かめましょう。",
+      "en": "In a shared task, offer a quiet form of support and check whether it is wanted."
+    },
+    "limitations": {
+      "ja": "比喩をすべての状況で自己主張を控える義務と解する必要はありません。",
+      "en": "The image need not imply that people should always avoid asserting themselves."
+    },
+    "verification_status": "passage_checked",
+    "license_information": "New explanatory text drafted for this public edition. Linked editions have separate terms."
+  },
+  {
+    "id": "public.ecclesiastes-time",
+    "concept_id": "public.ecclesiastes-time",
+    "domain": "classics",
+    "tradition": "Ecclesiastes",
+    "author": "Qoheleth",
+    "source_type": "classical_primary",
+    "publication_title": "Ecclesiastes",
+    "source_reference": "Chapter 3, verses 1–8",
+    "source_url": "https://www.gutenberg.org/files/30/30-h/30-h.htm",
+    "localized_terms": {
+      "ja": [
+        "伝道の書",
+        "コヘレト",
+        "時間",
+        "時"
+      ],
+      "en": [
+        "Ecclesiastes",
+        "time",
+        "seasons"
+      ]
+    },
+    "title": {
+      "ja": "伝道の書と時",
+      "en": "Time in Ecclesiastes"
+    },
+    "summary": {
+      "ja": "第3章は生と死、涙と笑いなど、異なる営みにそれぞれ時があると列挙します。",
+      "en": "The poem in chapter 3 sets contrasting human experiences, such as birth and death, alongside their times."
+    },
+    "definition": {
+      "ja": "第3章は生と死、涙と笑いなど、異なる営みにそれぞれ時があると列挙します。",
+      "en": "The poem in chapter 3 sets contrasting human experiences, such as birth and death, alongside their times."
+    },
+    "historical_context": {
+      "ja": "参照先は古典の英訳です。成立時期や解釈には諸説あります。",
+      "en": "The link provides an English translation of a classical text. Interpretations vary."
+    },
+    "interpretation": {
+      "ja": "人生の変化を一つの尺度だけで評価しない読み方ができます。",
+      "en": "The contrasts can prompt reflection on the changing character of human life."
+    },
+    "application": {
+      "ja": "今の状況で急がずに待てることと、今日取り組むことを一つずつ考えましょう。",
+      "en": "Identify one matter that can wait and one that needs attention today."
+    },
+    "limitations": {
+      "ja": "詩の宗教的背景を踏まえた解釈が必要です。",
+      "en": "The poem has a religious context that matters to its interpretation."
+    },
+    "verification_status": "passage_checked",
+    "license_information": "New explanatory text drafted for this public edition. Linked editions have separate terms."
+  },
+  {
+    "id": "public.epictetus",
+    "concept_id": "public.epictetus",
+    "domain": "classics",
+    "tradition": "Enchiridion",
+    "author": "Epictetus",
+    "source_type": "classical_primary",
+    "publication_title": "Enchiridion",
+    "source_reference": "1",
+    "source_url": "https://www.gutenberg.org/ebooks/45109",
+    "localized_terms": {
+      "ja": [
+        "エピクテトス",
+        "判断"
+      ],
+      "en": [
+        "Epictetus",
+        "control"
+      ]
+    },
+    "title": {
+      "ja": "判断と選択",
+      "en": "Judgment and choice"
+    },
+    "summary": {
+      "ja": "判断や選択と、他人の評判を区別します。",
+      "en": "The opening distinguishes choices from reputation."
+    },
+    "definition": {
+      "ja": "判断や選択と、他人の評判を区別します。",
+      "en": "The opening distinguishes choices from reputation."
+    },
+    "historical_context": {
+      "ja": "古典の該当箇所を参照。版によって表現が異なります。",
+      "en": "Classical passage; wording varies by edition."
+    },
+    "interpretation": {
+      "ja": "自分が働きかけられる範囲を考えます。",
+      "en": "Consider where you can act."
+    },
+    "application": {
+      "ja": "準備できることと結果を分けて書きます。",
+      "en": "Separate preparation from outcomes."
+    },
+    "limitations": {
+      "ja": "社会的制約も考慮します。",
+      "en": "Social constraints still matter."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.dhamma",
+    "concept_id": "public.dhamma",
+    "domain": "classics",
+    "tradition": "Dhammapada",
+    "author": "Buddhist tradition",
+    "source_type": "classical_primary",
+    "publication_title": "Dhammapada",
+    "source_reference": "5",
+    "source_url": "https://www.gutenberg.org/ebooks/2017",
+    "localized_terms": {
+      "ja": [
+        "法句経",
+        "怒り"
+      ],
+      "en": [
+        "Dhammapada",
+        "anger"
+      ]
+    },
+    "title": {
+      "ja": "怒りへの応答",
+      "en": "Responding to hostility"
+    },
+    "summary": {
+      "ja": "憎しみを重ねても対立は終わらないと説きます。",
+      "en": "The verse describes hostility as ending through a different response."
+    },
+    "definition": {
+      "ja": "憎しみを重ねても対立は終わらないと説きます。",
+      "en": "The verse describes hostility as ending through a different response."
+    },
+    "historical_context": {
+      "ja": "古典の該当箇所を参照。版によって表現が異なります。",
+      "en": "Classical passage; wording varies by edition."
+    },
+    "interpretation": {
+      "ja": "反応を選ぶ余地を考えます。",
+      "en": "Consider the response you choose."
+    },
+    "application": {
+      "ja": "返信前に事実と要望を分けます。",
+      "en": "Separate facts from requests before replying."
+    },
+    "limitations": {
+      "ja": "危険な関係にとどまる義務はありません。",
+      "en": "Safety can require distance."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.aristotle",
+    "concept_id": "public.aristotle",
+    "domain": "classics",
+    "tradition": "Nicomachean Ethics",
+    "author": "Aristotle",
+    "source_type": "classical_primary",
+    "publication_title": "Nicomachean Ethics",
+    "source_reference": "II.1",
+    "source_url": "https://www.gutenberg.org/ebooks/8438",
+    "localized_terms": {
+      "ja": [
+        "アリストテレス",
+        "習慣"
+      ],
+      "en": [
+        "Aristotle",
+        "habit"
+      ]
+    },
+    "title": {
+      "ja": "習慣と徳",
+      "en": "Habit and virtue"
+    },
+    "summary": {
+      "ja": "倫理的な徳の形成に習慣が関わると論じます。",
+      "en": "Book II connects ethical virtue with habituation."
+    },
+    "definition": {
+      "ja": "倫理的な徳の形成に習慣が関わると論じます。",
+      "en": "Book II connects ethical virtue with habituation."
+    },
+    "historical_context": {
+      "ja": "古典の該当箇所を参照。版によって表現が異なります。",
+      "en": "Classical passage; wording varies by edition."
+    },
+    "interpretation": {
+      "ja": "日々の行動と目標の関係を考えます。",
+      "en": "Connect repeated actions with your goals."
+    },
+    "application": {
+      "ja": "会議で全員に発言の機会を作ります。",
+      "en": "Make room for each person to speak."
+    },
+    "limitations": {
+      "ja": "古代の社会的前提には注意が必要です。",
+      "en": "The social assumptions of the account differ from ours."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.marcus",
+    "concept_id": "public.marcus",
+    "domain": "classics",
+    "tradition": "Meditations",
+    "author": "Marcus Aurelius",
+    "source_type": "classical_primary",
+    "publication_title": "Meditations",
+    "source_reference": "II.1",
+    "source_url": "https://www.gutenberg.org/ebooks/2680",
+    "localized_terms": {
+      "ja": [
+        "自省録",
+        "マルクス"
+      ],
+      "en": [
+        "Marcus",
+        "Aurelius",
+        "cooperation"
+      ]
+    },
+    "title": {
+      "ja": "他者との協働",
+      "en": "Cooperation"
+    },
+    "summary": {
+      "ja": "難しい人との出会いを予期し、人間の協働を思い起こします。",
+      "en": "The opening of Book II anticipates difficult encounters and recalls cooperation."
+    },
+    "definition": {
+      "ja": "難しい人との出会いを予期し、人間の協働を思い起こします。",
+      "en": "The opening of Book II anticipates difficult encounters and recalls cooperation."
+    },
+    "historical_context": {
+      "ja": "古典の該当箇所を参照。版によって表現が異なります。",
+      "en": "Classical passage; wording varies by edition."
+    },
+    "interpretation": {
+      "ja": "摩擦への対応を準備する視点になります。",
+      "en": "Anticipating friction can help prepare a response."
+    },
+    "application": {
+      "ja": "意見の違う相手に共通の目的を尋ねます。",
+      "en": "Ask someone with a different view about a shared goal."
+    },
+    "limitations": {
+      "ja": "他者への決めつけに注意します。",
+      "en": "Avoid fixed judgments about others."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.tao",
+    "concept_id": "public.tao",
+    "domain": "classics",
+    "tradition": "Tao Teh King",
+    "author": "Laozi",
+    "source_type": "classical_primary",
+    "publication_title": "Tao Teh King",
+    "source_reference": "78",
+    "source_url": "https://www.gutenberg.org/ebooks/216",
+    "localized_terms": {
+      "ja": [
+        "老子",
+        "道徳経"
+      ],
+      "en": [
+        "Laozi",
+        "water"
+      ]
+    },
+    "title": {
+      "ja": "柔らかさ",
+      "en": "Softness"
+    },
+    "summary": {
+      "ja": "水の柔らかさと硬いものに及ぼす働きを対比します。",
+      "en": "Chapter 78 contrasts soft water with its effects on hard things."
+    },
+    "definition": {
+      "ja": "水の柔らかさと硬いものに及ぼす働きを対比します。",
+      "en": "Chapter 78 contrasts soft water with its effects on hard things."
+    },
+    "historical_context": {
+      "ja": "古典の該当箇所を参照。版によって表現が異なります。",
+      "en": "Classical passage; wording varies by edition."
+    },
+    "interpretation": {
+      "ja": "方法を変える余地を考えられます。",
+      "en": "Consider changing your approach."
+    },
+    "application": {
+      "ja": "議論が止まったら目的を尋ねます。",
+      "en": "Ask about the goal when discussion stalls."
+    },
+    "limitations": {
+      "ja": "常に譲歩する義務を意味しません。",
+      "en": "This does not require constant concession."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.analects-reciprocity",
+    "concept_id": "public.analects-reciprocity",
+    "domain": "classics",
+    "tradition": "The Analects",
+    "author": "Confucius",
+    "source_type": "classical_primary",
+    "publication_title": "The Analects",
+    "source_reference": "15.24",
+    "source_url": "https://www.gutenberg.org/ebooks/3330",
+    "localized_terms": {
+      "ja": [
+        "他者への配慮"
+      ],
+      "en": [
+        "Reciprocity"
+      ]
+    },
+    "title": {
+      "ja": "他者への配慮",
+      "en": "Reciprocity"
+    },
+    "summary": {
+      "ja": "自分が望まないことを他者に押しつけないよう説きます。",
+      "en": "The passage cautions against imposing on others what one dislikes."
+    },
+    "definition": {
+      "ja": "自分が望まないことを他者に押しつけないよう説きます。",
+      "en": "The passage cautions against imposing on others what one dislikes."
+    },
+    "historical_context": {
+      "ja": "版によって表現や節番号が異なります。",
+      "en": "Wording and numbering vary by edition."
+    },
+    "interpretation": {
+      "ja": "相手の希望を尋ねる出発点になります。",
+      "en": "Ask about the other person’s preferences."
+    },
+    "application": {
+      "ja": "依頼の前に負担を確認します。",
+      "en": "Check the burden before making a request."
+    },
+    "limitations": {
+      "ja": "自分と相手の好みは異なります。",
+      "en": "Preferences can differ."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.analects-review",
+    "concept_id": "public.analects-review",
+    "domain": "classics",
+    "tradition": "The Analects",
+    "author": "Confucius",
+    "source_type": "classical_primary",
+    "publication_title": "The Analects",
+    "source_reference": "1.4",
+    "source_url": "https://www.gutenberg.org/ebooks/3330",
+    "localized_terms": {
+      "ja": [
+        "日々の省察"
+      ],
+      "en": [
+        "Daily",
+        "reflection"
+      ]
+    },
+    "title": {
+      "ja": "日々の省察",
+      "en": "Daily reflection"
+    },
+    "summary": {
+      "ja": "曾子は誠実さと学びの実践を振り返ります。",
+      "en": "Zengzi reflects on sincerity and practicing what he learned."
+    },
+    "definition": {
+      "ja": "曾子は誠実さと学びの実践を振り返ります。",
+      "en": "Zengzi reflects on sincerity and practicing what he learned."
+    },
+    "historical_context": {
+      "ja": "版によって表現や節番号が異なります。",
+      "en": "Wording and numbering vary by edition."
+    },
+    "interpretation": {
+      "ja": "振り返りを次の行動に結びつけます。",
+      "en": "Connect reflection with a next action."
+    },
+    "application": {
+      "ja": "今日の約束を一つ確認します。",
+      "en": "Review one promise made today."
+    },
+    "limitations": {
+      "ja": "自己批判を強める必要はありません。",
+      "en": "Reflection need not become self-criticism."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.tao-change",
+    "concept_id": "public.tao-change",
+    "domain": "classics",
+    "tradition": "Tao Teh King",
+    "author": "Laozi",
+    "source_type": "classical_primary",
+    "publication_title": "Tao Teh King",
+    "source_reference": "64",
+    "source_url": "https://www.gutenberg.org/ebooks/216",
+    "localized_terms": {
+      "ja": [
+        "小さな始まり"
+      ],
+      "en": [
+        "Small",
+        "beginnings"
+      ]
+    },
+    "title": {
+      "ja": "小さな始まり",
+      "en": "Small beginnings"
+    },
+    "summary": {
+      "ja": "大きな営みも小さな始まりから進むと描きます。",
+      "en": "The chapter uses small beginnings to describe the development of large undertakings."
+    },
+    "definition": {
+      "ja": "大きな営みも小さな始まりから進むと描きます。",
+      "en": "The chapter uses small beginnings to describe the development of large undertakings."
+    },
+    "historical_context": {
+      "ja": "版によって表現や節番号が異なります。",
+      "en": "Wording and numbering vary by edition."
+    },
+    "interpretation": {
+      "ja": "早い段階で手を打つ意味を考えます。",
+      "en": "Consider early attention to a developing issue."
+    },
+    "application": {
+      "ja": "気になる課題を一つ小さな作業に分けます。",
+      "en": "Break one concern into a small task."
+    },
+    "limitations": {
+      "ja": "複雑な問題が常に簡単になるわけではありません。",
+      "en": "Complex problems may remain difficult."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.dhamma-attention",
+    "concept_id": "public.dhamma-attention",
+    "domain": "classics",
+    "tradition": "Dhammapada",
+    "author": "Buddhist tradition",
+    "source_type": "classical_primary",
+    "publication_title": "Dhammapada",
+    "source_reference": "21",
+    "source_url": "https://www.gutenberg.org/ebooks/2017",
+    "localized_terms": {
+      "ja": [
+        "注意深さ"
+      ],
+      "en": [
+        "Heedfulness"
+      ]
+    },
+    "title": {
+      "ja": "注意深さ",
+      "en": "Heedfulness"
+    },
+    "summary": {
+      "ja": "注意深い実践の重要性が示されます。",
+      "en": "The verse emphasizes heedfulness in practice."
+    },
+    "definition": {
+      "ja": "注意深い実践の重要性が示されます。",
+      "en": "The verse emphasizes heedfulness in practice."
+    },
+    "historical_context": {
+      "ja": "版によって表現や節番号が異なります。",
+      "en": "Wording and numbering vary by edition."
+    },
+    "interpretation": {
+      "ja": "注意を向け直す習慣について考えます。",
+      "en": "Reflect on habits of renewing attention."
+    },
+    "application": {
+      "ja": "一日の終わりに注意が逸れた場面を振り返ります。",
+      "en": "Review one moment when attention wandered."
+    },
+    "limitations": {
+      "ja": "宗教的実践の背景を踏まえて読みます。",
+      "en": "The verse belongs to a religious practice."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.epictetus-impressions",
+    "concept_id": "public.epictetus-impressions",
+    "domain": "classics",
+    "tradition": "Enchiridion",
+    "author": "Epictetus",
+    "source_type": "classical_primary",
+    "publication_title": "Enchiridion",
+    "source_reference": "5",
+    "source_url": "https://www.gutenberg.org/ebooks/45109",
+    "localized_terms": {
+      "ja": [
+        "出来事と判断"
+      ],
+      "en": [
+        "Events",
+        "and",
+        "judgments"
+      ]
+    },
+    "title": {
+      "ja": "出来事と判断",
+      "en": "Events and judgments"
+    },
+    "summary": {
+      "ja": "出来事とそれについての判断を区別します。",
+      "en": "The passage distinguishes events from judgments about them."
+    },
+    "definition": {
+      "ja": "出来事とそれについての判断を区別します。",
+      "en": "The passage distinguishes events from judgments about them."
+    },
+    "historical_context": {
+      "ja": "版によって表現や節番号が異なります。",
+      "en": "Wording and numbering vary by edition."
+    },
+    "interpretation": {
+      "ja": "解釈を確かめる機会になります。",
+      "en": "Examine the interpretation you have made."
+    },
+    "application": {
+      "ja": "気になった出来事の事実と推測を分けます。",
+      "en": "Separate facts and assumptions about an event."
+    },
+    "limitations": {
+      "ja": "苦痛には身体的社会的な原因もあります。",
+      "en": "Distress can have physical and social causes."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.aristotle-friend",
+    "concept_id": "public.aristotle-friend",
+    "domain": "classics",
+    "tradition": "Nicomachean Ethics",
+    "author": "Aristotle",
+    "source_type": "classical_primary",
+    "publication_title": "Nicomachean Ethics",
+    "source_reference": "VIII.1",
+    "source_url": "https://www.gutenberg.org/ebooks/8438",
+    "localized_terms": {
+      "ja": [
+        "友愛と生活"
+      ],
+      "en": [
+        "Friendship"
+      ]
+    },
+    "title": {
+      "ja": "友愛と生活",
+      "en": "Friendship"
+    },
+    "summary": {
+      "ja": "友愛が生活にとって重要だと論じます。",
+      "en": "Book VIII presents friendship as important to living well."
+    },
+    "definition": {
+      "ja": "友愛が生活にとって重要だと論じます。",
+      "en": "Book VIII presents friendship as important to living well."
+    },
+    "historical_context": {
+      "ja": "版によって表現や節番号が異なります。",
+      "en": "Wording and numbering vary by edition."
+    },
+    "interpretation": {
+      "ja": "関係を育てる時間について考えます。",
+      "en": "Consider time spent nurturing relationships."
+    },
+    "application": {
+      "ja": "信頼する人と互いの近況を話します。",
+      "en": "Exchange updates with someone you trust."
+    },
+    "limitations": {
+      "ja": "古代の関係観には時代的な制約があります。",
+      "en": "The account reflects its historical setting."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.marcus-mind",
+    "concept_id": "public.marcus-mind",
+    "domain": "classics",
+    "tradition": "Meditations",
+    "author": "Marcus Aurelius",
+    "source_type": "classical_primary",
+    "publication_title": "Meditations",
+    "source_reference": "II.1",
+    "source_url": "https://www.gutenberg.org/ebooks/2680",
+    "localized_terms": {
+      "ja": [
+        "協働への準備"
+      ],
+      "en": [
+        "Preparing",
+        "to",
+        "cooperate"
+      ]
+    },
+    "title": {
+      "ja": "協働への準備",
+      "en": "Preparing to cooperate"
+    },
+    "summary": {
+      "ja": "難しい出会いを予期し、人間の協働を思い起こします。",
+      "en": "The opening of Book II anticipates difficult encounters and recalls cooperation."
+    },
+    "definition": {
+      "ja": "難しい出会いを予期し、人間の協働を思い起こします。",
+      "en": "The opening of Book II anticipates difficult encounters and recalls cooperation."
+    },
+    "historical_context": {
+      "ja": "版によって表現や節番号が異なります。",
+      "en": "Wording and numbering vary by edition."
+    },
+    "interpretation": {
+      "ja": "摩擦の前に対応を準備できます。",
+      "en": "Prepare a response before friction arises."
+    },
+    "application": {
+      "ja": "会議で共通の目的を確認します。",
+      "en": "Confirm a shared purpose in a meeting."
+    },
+    "limitations": {
+      "ja": "相手を先入観で判断しないよう注意します。",
+      "en": "Avoid prejudging the other person."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.ecclesiastes-work",
+    "concept_id": "public.ecclesiastes-work",
+    "domain": "classics",
+    "tradition": "Ecclesiastes",
+    "author": "Qoheleth",
+    "source_type": "classical_primary",
+    "publication_title": "Ecclesiastes",
+    "source_reference": "2:24",
+    "source_url": "https://www.gutenberg.org/ebooks/30",
+    "localized_terms": {
+      "ja": [
+        "仕事の喜び"
+      ],
+      "en": [
+        "Enjoyment",
+        "of",
+        "work"
+      ]
+    },
+    "title": {
+      "ja": "仕事の喜び",
+      "en": "Enjoyment of work"
+    },
+    "summary": {
+      "ja": "仕事の喜びを神からの賜物として描きます。",
+      "en": "The passage describes enjoyment of work as a gift from God."
+    },
+    "definition": {
+      "ja": "仕事の喜びを神からの賜物として描きます。",
+      "en": "The passage describes enjoyment of work as a gift from God."
+    },
+    "historical_context": {
+      "ja": "版によって表現や節番号が異なります。",
+      "en": "Wording and numbering vary by edition."
+    },
+    "interpretation": {
+      "ja": "成果以外の日々の経験に目を向けます。",
+      "en": "Attend to daily experience alongside outcomes."
+    },
+    "application": {
+      "ja": "今日の仕事の満足と負担を記録します。",
+      "en": "Note a satisfying moment and a burden from work."
+    },
+    "limitations": {
+      "ja": "宗教的な背景を持つ省察です。",
+      "en": "The reflection has a religious context."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.tea-space",
+    "concept_id": "public.tea-space",
+    "domain": "classics",
+    "tradition": "The Book of Tea",
+    "author": "Kakuzo Okakura",
+    "source_type": "classical_primary",
+    "publication_title": "The Book of Tea",
+    "source_reference": "IV",
+    "source_url": "https://www.gutenberg.org/ebooks/769",
+    "localized_terms": {
+      "ja": [
+        "余白と場",
+        "Kakuzo Okakura"
+      ],
+      "en": [
+        "Space and hospitality",
+        "The Book of Tea"
+      ]
+    },
+    "title": {
+      "ja": "余白と場",
+      "en": "Space and hospitality"
+    },
+    "summary": {
+      "ja": "茶室を、道具と客の関係を整える場として描きます。",
+      "en": "The tea room is described through the arrangement of objects and guests."
+    },
+    "definition": {
+      "ja": "茶室を、道具と客の関係を整える場として描きます。",
+      "en": "The tea room is described through the arrangement of objects and guests."
+    },
+    "historical_context": {
+      "ja": "版や解釈によって読み方が異なります。",
+      "en": "Readings vary by edition and interpretation."
+    },
+    "interpretation": {
+      "ja": "場の設計が対話に与える影響を考えます。",
+      "en": "Consider how a space shapes conversation."
+    },
+    "application": {
+      "ja": "会議で話しやすい席の配置を考えます。",
+      "en": "Arrange seats to support discussion."
+    },
+    "limitations": {
+      "ja": "著者の文化解釈は一つの視点です。",
+      "en": "The author offers a particular cultural interpretation."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.tea-art",
+    "concept_id": "public.tea-art",
+    "domain": "classics",
+    "tradition": "The Book of Tea",
+    "author": "Kakuzo Okakura",
+    "source_type": "classical_primary",
+    "publication_title": "The Book of Tea",
+    "source_reference": "V",
+    "source_url": "https://www.gutenberg.org/ebooks/769",
+    "localized_terms": {
+      "ja": [
+        "鑑賞の姿勢",
+        "Kakuzo Okakura"
+      ],
+      "en": [
+        "Art appreciation",
+        "The Book of Tea"
+      ]
+    },
+    "title": {
+      "ja": "鑑賞の姿勢",
+      "en": "Art appreciation"
+    },
+    "summary": {
+      "ja": "作品を見る側の関わりにも注意を向けます。",
+      "en": "The chapter attends to the viewer’s part in appreciating art."
+    },
+    "definition": {
+      "ja": "作品を見る側の関わりにも注意を向けます。",
+      "en": "The chapter attends to the viewer’s part in appreciating art."
+    },
+    "historical_context": {
+      "ja": "版や解釈によって読み方が異なります。",
+      "en": "Readings vary by edition and interpretation."
+    },
+    "interpretation": {
+      "ja": "観察と自分の先入観を分けて考えます。",
+      "en": "Separate observation from preconceptions."
+    },
+    "application": {
+      "ja": "作品を見て気づいた形と感じたことを記録します。",
+      "en": "Note what you see and how you respond."
+    },
+    "limitations": {
+      "ja": "鑑賞の仕方は文化や個人で異なります。",
+      "en": "Appreciation varies across people and cultures."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.tea-flowers",
+    "concept_id": "public.tea-flowers",
+    "domain": "classics",
+    "tradition": "The Book of Tea",
+    "author": "Kakuzo Okakura",
+    "source_type": "classical_primary",
+    "publication_title": "The Book of Tea",
+    "source_reference": "VI",
+    "source_url": "https://www.gutenberg.org/ebooks/769",
+    "localized_terms": {
+      "ja": [
+        "花と選択",
+        "Kakuzo Okakura"
+      ],
+      "en": [
+        "Flowers and selection",
+        "The Book of Tea"
+      ]
+    },
+    "title": {
+      "ja": "花と選択",
+      "en": "Flowers and selection"
+    },
+    "summary": {
+      "ja": "花の扱いを通じて自然と人の関係を考えます。",
+      "en": "The chapter reflects on relationships with nature through flowers."
+    },
+    "definition": {
+      "ja": "花の扱いを通じて自然と人の関係を考えます。",
+      "en": "The chapter reflects on relationships with nature through flowers."
+    },
+    "historical_context": {
+      "ja": "版や解釈によって読み方が異なります。",
+      "en": "Readings vary by edition and interpretation."
+    },
+    "interpretation": {
+      "ja": "何を選び何を残すかを考えます。",
+      "en": "Consider what to select and leave aside."
+    },
+    "application": {
+      "ja": "場に必要なものを一つ選びます。",
+      "en": "Choose one element appropriate to a space."
+    },
+    "limitations": {
+      "ja": "茶の湯全体を代表する説明ではありません。",
+      "en": "This is one author’s account of tea culture."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.plato-justice",
+    "concept_id": "public.plato-justice",
+    "domain": "classics",
+    "tradition": "The Republic",
+    "author": "Plato",
+    "source_type": "classical_primary",
+    "publication_title": "The Republic",
+    "source_reference": "IV",
+    "source_url": "https://www.gutenberg.org/ebooks/1497",
+    "localized_terms": {
+      "ja": [
+        "正義と秩序",
+        "Plato"
+      ],
+      "en": [
+        "Justice and order",
+        "The Republic"
+      ]
+    },
+    "title": {
+      "ja": "正義と秩序",
+      "en": "Justice and order"
+    },
+    "summary": {
+      "ja": "都市と魂の類比から正義を考えます。",
+      "en": "The dialogue uses an analogy between city and soul to examine justice."
+    },
+    "definition": {
+      "ja": "都市と魂の類比から正義を考えます。",
+      "en": "The dialogue uses an analogy between city and soul to examine justice."
+    },
+    "historical_context": {
+      "ja": "版や解釈によって読み方が異なります。",
+      "en": "Readings vary by edition and interpretation."
+    },
+    "interpretation": {
+      "ja": "役割と全体の関係を検討できます。",
+      "en": "Examine how roles relate to a whole."
+    },
+    "application": {
+      "ja": "チームの役割分担を確認します。",
+      "en": "Review the roles in a team."
+    },
+    "limitations": {
+      "ja": "古代の政治構想には現代の平等観と異なる点があります。",
+      "en": "The political model differs from modern views of equality."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.plato-cave",
+    "concept_id": "public.plato-cave",
+    "domain": "classics",
+    "tradition": "The Republic",
+    "author": "Plato",
+    "source_type": "classical_primary",
+    "publication_title": "The Republic",
+    "source_reference": "VII",
+    "source_url": "https://www.gutenberg.org/ebooks/1497",
+    "localized_terms": {
+      "ja": [
+        "見え方と学び",
+        "Plato"
+      ],
+      "en": [
+        "Learning and appearances",
+        "The Republic"
+      ]
+    },
+    "title": {
+      "ja": "見え方と学び",
+      "en": "Learning and appearances"
+    },
+    "summary": {
+      "ja": "洞窟の比喩で見慣れた世界から学びへの転換を描きます。",
+      "en": "The cave image portrays a difficult change in how people understand their surroundings."
+    },
+    "definition": {
+      "ja": "洞窟の比喩で見慣れた世界から学びへの転換を描きます。",
+      "en": "The cave image portrays a difficult change in how people understand their surroundings."
+    },
+    "historical_context": {
+      "ja": "版や解釈によって読み方が異なります。",
+      "en": "Readings vary by edition and interpretation."
+    },
+    "interpretation": {
+      "ja": "慣れた説明を問い直す視点になります。",
+      "en": "Question familiar explanations."
+    },
+    "application": {
+      "ja": "確信している説明に別の根拠があるか探します。",
+      "en": "Look for another explanation of a familiar claim."
+    },
+    "limitations": {
+      "ja": "比喩の解釈には幅があります。",
+      "en": "The metaphor admits different readings."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.gita-action",
+    "concept_id": "public.gita-action",
+    "domain": "classics",
+    "tradition": "Bhagavad Gita",
+    "author": "Bhagavad Gita",
+    "source_type": "classical_primary",
+    "publication_title": "Bhagavad Gita",
+    "source_reference": "2.47",
+    "source_url": "https://www.gutenberg.org/ebooks/2388",
+    "localized_terms": {
+      "ja": [
+        "行為と結果",
+        "Bhagavad Gita"
+      ],
+      "en": [
+        "Action and results",
+        "Bhagavad Gita"
+      ]
+    },
+    "title": {
+      "ja": "行為と結果",
+      "en": "Action and results"
+    },
+    "summary": {
+      "ja": "行為とその成果への執着の関係を説きます。",
+      "en": "The passage considers action and attachment to its fruits."
+    },
+    "definition": {
+      "ja": "行為とその成果への執着の関係を説きます。",
+      "en": "The passage considers action and attachment to its fruits."
+    },
+    "historical_context": {
+      "ja": "版や解釈によって読み方が異なります。",
+      "en": "Readings vary by edition and interpretation."
+    },
+    "interpretation": {
+      "ja": "結果を保証できない中で何を選ぶか考えます。",
+      "en": "Consider choices when outcomes cannot be guaranteed."
+    },
+    "application": {
+      "ja": "取り組む理由と自分で選べる行動を書きます。",
+      "en": "Write down your reasons and available actions."
+    },
+    "limitations": {
+      "ja": "宗教的な義務の背景を考慮してください。",
+      "en": "The teaching has a religious context of duty."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.gita-balance",
+    "concept_id": "public.gita-balance",
+    "domain": "classics",
+    "tradition": "Bhagavad Gita",
+    "author": "Bhagavad Gita",
+    "source_type": "classical_primary",
+    "publication_title": "Bhagavad Gita",
+    "source_reference": "6.16–17",
+    "source_url": "https://www.gutenberg.org/ebooks/2388",
+    "localized_terms": {
+      "ja": [
+        "生活の節度",
+        "Bhagavad Gita"
+      ],
+      "en": [
+        "Balance in daily life",
+        "Bhagavad Gita"
+      ]
+    },
+    "title": {
+      "ja": "生活の節度",
+      "en": "Balance in daily life"
+    },
+    "summary": {
+      "ja": "食事や睡眠の極端さを避ける生活に触れます。",
+      "en": "The passage discusses moderation in eating and sleep."
+    },
+    "definition": {
+      "ja": "食事や睡眠の極端さを避ける生活に触れます。",
+      "en": "The passage discusses moderation in eating and sleep."
+    },
+    "historical_context": {
+      "ja": "版や解釈によって読み方が異なります。",
+      "en": "Readings vary by edition and interpretation."
+    },
+    "interpretation": {
+      "ja": "実践を続ける生活の条件を考えます。",
+      "en": "Consider conditions that support sustained practice."
+    },
+    "application": {
+      "ja": "休息と活動の配分を振り返ります。",
+      "en": "Review the balance of rest and activity."
+    },
+    "limitations": {
+      "ja": "医学的な処方としては使えません。",
+      "en": "This is not a medical prescription."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.marcus-time",
+    "concept_id": "public.marcus-time",
+    "domain": "classics",
+    "tradition": "Meditations",
+    "author": "Marcus Aurelius",
+    "source_type": "classical_primary",
+    "publication_title": "Meditations",
+    "source_reference": "II.14",
+    "source_url": "https://www.gutenberg.org/ebooks/2680",
+    "localized_terms": {
+      "ja": [
+        "現在への注意",
+        "Marcus Aurelius"
+      ],
+      "en": [
+        "Present attention",
+        "Meditations"
+      ]
+    },
+    "title": {
+      "ja": "現在への注意",
+      "en": "Present attention"
+    },
+    "summary": {
+      "ja": "現在の時間に注意を向けます。",
+      "en": "The reflection directs attention to the present."
+    },
+    "definition": {
+      "ja": "現在の時間に注意を向けます。",
+      "en": "The reflection directs attention to the present."
+    },
+    "historical_context": {
+      "ja": "版によって表現が異なります。",
+      "en": "Wording varies by edition."
+    },
+    "application": {
+      "ja": "今日扱える課題を選びます。",
+      "en": "Choose a task available today."
+    },
+    "interpretation": {
+      "ja": "今できることに注意を戻す読み方です。",
+      "en": "Read this as a prompt to return attention to available action."
+    },
+    "limitations": {
+      "ja": "将来の計画も必要です。",
+      "en": "Planning still matters."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.epictetus-role",
+    "concept_id": "public.epictetus-role",
+    "domain": "classics",
+    "tradition": "Enchiridion",
+    "author": "Epictetus",
+    "source_type": "classical_primary",
+    "publication_title": "Enchiridion",
+    "source_reference": "17",
+    "source_url": "https://www.gutenberg.org/ebooks/45109",
+    "localized_terms": {
+      "ja": [
+        "役割と選択",
+        "Epictetus"
+      ],
+      "en": [
+        "Roles",
+        "Enchiridion"
+      ]
+    },
+    "title": {
+      "ja": "役割と選択",
+      "en": "Roles"
+    },
+    "summary": {
+      "ja": "人生の役割を演劇の役になぞらえます。",
+      "en": "Life roles are compared with parts in a play."
+    },
+    "definition": {
+      "ja": "人生の役割を演劇の役になぞらえます。",
+      "en": "Life roles are compared with parts in a play."
+    },
+    "historical_context": {
+      "ja": "版によって表現が異なります。",
+      "en": "Wording varies by edition."
+    },
+    "application": {
+      "ja": "役割の変更を相談します。",
+      "en": "Discuss changes to your role."
+    },
+    "interpretation": {
+      "ja": "役割の中で選べる振る舞いを探します。",
+      "en": "Look for choices within a role."
+    },
+    "limitations": {
+      "ja": "不公平な役割を受け入れる義務はありません。",
+      "en": "An unfair role need not be accepted."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.aristotle-wisdom",
+    "concept_id": "public.aristotle-wisdom",
+    "domain": "classics",
+    "tradition": "Nicomachean Ethics",
+    "author": "Aristotle",
+    "source_type": "classical_primary",
+    "publication_title": "Nicomachean Ethics",
+    "source_reference": "VI.5",
+    "source_url": "https://www.gutenberg.org/ebooks/8438",
+    "localized_terms": {
+      "ja": [
+        "実践知",
+        "Aristotle"
+      ],
+      "en": [
+        "Practical wisdom",
+        "Nicomachean Ethics"
+      ]
+    },
+    "title": {
+      "ja": "実践知",
+      "en": "Practical wisdom"
+    },
+    "summary": {
+      "ja": "よい行為についての熟慮を論じます。",
+      "en": "Practical wisdom concerns deliberation about good action."
+    },
+    "definition": {
+      "ja": "よい行為についての熟慮を論じます。",
+      "en": "Practical wisdom concerns deliberation about good action."
+    },
+    "historical_context": {
+      "ja": "版によって表現が異なります。",
+      "en": "Wording varies by edition."
+    },
+    "application": {
+      "ja": "決定前に不足情報を確かめます。",
+      "en": "Check a missing fact before deciding."
+    },
+    "interpretation": {
+      "ja": "一般論と個別の事情を結びつけて判断します。",
+      "en": "Connect general goals with particular circumstances."
+    },
+    "limitations": {
+      "ja": "唯一の正解を保証しません。",
+      "en": "It guarantees no single answer."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.aristotle-justice",
+    "concept_id": "public.aristotle-justice",
+    "domain": "classics",
+    "tradition": "Nicomachean Ethics",
+    "author": "Aristotle",
+    "source_type": "classical_primary",
+    "publication_title": "Nicomachean Ethics",
+    "source_reference": "V.1",
+    "source_url": "https://www.gutenberg.org/ebooks/8438",
+    "localized_terms": {
+      "ja": [
+        "正義と関係",
+        "Aristotle"
+      ],
+      "en": [
+        "Justice",
+        "Nicomachean Ethics"
+      ]
+    },
+    "title": {
+      "ja": "正義と関係",
+      "en": "Justice"
+    },
+    "summary": {
+      "ja": "正義を他者との関係に関わる徳として検討します。",
+      "en": "Justice is examined in relation to others."
+    },
+    "definition": {
+      "ja": "正義を他者との関係に関わる徳として検討します。",
+      "en": "Justice is examined in relation to others."
+    },
+    "historical_context": {
+      "ja": "版によって表現が異なります。",
+      "en": "Wording varies by edition."
+    },
+    "application": {
+      "ja": "仕事の分担が誰に影響するか確認します。",
+      "en": "Review work allocation with those involved."
+    },
+    "interpretation": {
+      "ja": "自分の行為が他者に及ぼす影響を考えます。",
+      "en": "Consider how actions affect other people."
+    },
+    "limitations": {
+      "ja": "古代の市民観には排除がありました。",
+      "en": "Ancient citizenship involved exclusion."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.analects-harmony",
+    "concept_id": "public.analects-harmony",
+    "domain": "classics",
+    "tradition": "The Analects",
+    "author": "Confucius",
+    "source_type": "classical_primary",
+    "publication_title": "The Analects",
+    "source_reference": "13.23",
+    "source_url": "https://www.gutenberg.org/ebooks/3330",
+    "localized_terms": {
+      "ja": [
+        "調和と同調",
+        "Confucius"
+      ],
+      "en": [
+        "Harmony",
+        "The Analects"
+      ]
+    },
+    "title": {
+      "ja": "調和と同調",
+      "en": "Harmony"
+    },
+    "summary": {
+      "ja": "調和と単なる同調の違いを語ります。",
+      "en": "The passage distinguishes harmony from mere agreement."
+    },
+    "definition": {
+      "ja": "調和と単なる同調の違いを語ります。",
+      "en": "The passage distinguishes harmony from mere agreement."
+    },
+    "historical_context": {
+      "ja": "版によって表現が異なります。",
+      "en": "Wording varies by edition."
+    },
+    "application": {
+      "ja": "会議で異論を一つ歓迎します。",
+      "en": "Invite a differing view in a meeting."
+    },
+    "interpretation": {
+      "ja": "違いを保ちながら協力する可能性を考えます。",
+      "en": "Consider cooperation that leaves room for difference."
+    },
+    "limitations": {
+      "ja": "調和を理由に異論を抑えないようにします。",
+      "en": "Do not silence dissent in the name of harmony."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.tao-begin",
+    "concept_id": "public.tao-begin",
+    "domain": "classics",
+    "tradition": "Tao Teh King",
+    "author": "Laozi",
+    "source_type": "classical_primary",
+    "publication_title": "Tao Teh King",
+    "source_reference": "64",
+    "source_url": "https://www.gutenberg.org/ebooks/216",
+    "localized_terms": {
+      "ja": [
+        "小さな始まり",
+        "Laozi"
+      ],
+      "en": [
+        "Small beginnings",
+        "Tao Teh King"
+      ]
+    },
+    "title": {
+      "ja": "小さな始まり",
+      "en": "Small beginnings"
+    },
+    "summary": {
+      "ja": "大きな営みが小さな始まりから進むと描きます。",
+      "en": "Large undertakings develop from small beginnings."
+    },
+    "definition": {
+      "ja": "大きな営みが小さな始まりから進むと描きます。",
+      "en": "Large undertakings develop from small beginnings."
+    },
+    "historical_context": {
+      "ja": "版によって表現が異なります。",
+      "en": "Wording varies by edition."
+    },
+    "application": {
+      "ja": "課題を小さな作業に分けます。",
+      "en": "Break a concern into a small task."
+    },
+    "interpretation": {
+      "ja": "小さな変化を早く見つける視点になります。",
+      "en": "Consider noticing changes while they are small."
+    },
+    "limitations": {
+      "ja": "複雑さが消えるわけではありません。",
+      "en": "Complexity may remain."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.marcus-duty",
+    "concept_id": "public.marcus-duty",
+    "domain": "classics",
+    "tradition": "Meditations",
+    "author": "Marcus Aurelius",
+    "source_type": "classical_primary",
+    "publication_title": "Meditations",
+    "source_reference": "V.1",
+    "source_url": "https://www.gutenberg.org/ebooks/2680",
+    "localized_terms": {
+      "ja": [
+        "朝の務め",
+        "Marcus Aurelius"
+      ],
+      "en": [
+        "Morning duties",
+        "Meditations"
+      ]
+    },
+    "title": {
+      "ja": "朝の務め",
+      "en": "Morning duties"
+    },
+    "summary": {
+      "ja": "朝に起きて務めに向かうことを省察します。",
+      "en": "The passage reflects on rising to undertake one's work."
+    },
+    "definition": {
+      "ja": "朝に起きて務めに向かうことを省察します。",
+      "en": "The passage reflects on rising to undertake one's work."
+    },
+    "historical_context": {
+      "ja": "版によって表現が異なります。",
+      "en": "Wording varies by edition."
+    },
+    "application": {
+      "ja": "今日の務めと必要な休息を整理します。",
+      "en": "List today's duties and needed rest."
+    },
+    "interpretation": {
+      "ja": "日々の務めをどう引き受けるか考えます。",
+      "en": "Consider how to approach daily responsibilities."
+    },
+    "limitations": {
+      "ja": "休息を否定する根拠にはなりません。",
+      "en": "This does not justify denying rest."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.nitobe-rectitude",
+    "concept_id": "public.nitobe-rectitude",
+    "domain": "classics",
+    "tradition": "Bushido, the Soul of Japan",
+    "author": "Inazo Nitobe",
+    "source_type": "classical_primary",
+    "publication_title": "Bushido, the Soul of Japan",
+    "source_reference": "Rectitude or Justice",
+    "source_url": "https://www.gutenberg.org/ebooks/12096",
+    "localized_terms": {
+      "ja": [
+        "正しさと判断",
+        "Inazo Nitobe"
+      ],
+      "en": [
+        "Rectitude and judgment",
+        "Bushido, the Soul of Japan"
+      ]
+    },
+    "title": {
+      "ja": "正しさと判断",
+      "en": "Rectitude and judgment"
+    },
+    "summary": {
+      "ja": "利益に流されず、行動の正しさを考える徳を論じます。",
+      "en": "Nitobe discusses rectitude as a virtue of acting according to right judgment."
+    },
+    "definition": {
+      "ja": "利益に流されず、行動の正しさを考える徳を論じます。",
+      "en": "Nitobe discusses rectitude as a virtue of acting according to right judgment."
+    },
+    "historical_context": {
+      "ja": "明治期に武士の倫理を海外へ紹介した著作です。",
+      "en": "A Meiji-era account of warrior ethics addressed to an international readership."
+    },
+    "application": {
+      "ja": "判断の理由を言葉にして関係者に説明します。",
+      "en": "Explain the reasons for a decision to those affected."
+    },
+    "interpretation": {
+      "ja": "一貫した原則と状況への配慮を両立できるか考えます。",
+      "en": "Ask how a consistent principle can accommodate circumstances."
+    },
+    "limitations": {
+      "ja": "武士の身分倫理を現代の普遍的規範とみなすには注意が必要です。",
+      "en": "The ethics of a warrior class should not be treated as universal."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.nitobe-courage",
+    "concept_id": "public.nitobe-courage",
+    "domain": "classics",
+    "tradition": "Bushido, the Soul of Japan",
+    "author": "Inazo Nitobe",
+    "source_type": "classical_primary",
+    "publication_title": "Bushido, the Soul of Japan",
+    "source_reference": "Courage, the Spirit of Daring and Bearing",
+    "source_url": "https://www.gutenberg.org/ebooks/12096",
+    "localized_terms": {
+      "ja": [
+        "勇気と慎重さ",
+        "Inazo Nitobe"
+      ],
+      "en": [
+        "Courage and restraint",
+        "Bushido, the Soul of Japan"
+      ]
+    },
+    "title": {
+      "ja": "勇気と慎重さ",
+      "en": "Courage and restraint"
+    },
+    "summary": {
+      "ja": "勇気を正しいことのために行動する姿勢として論じます。",
+      "en": "Nitobe relates courage to action guided by a sense of right."
+    },
+    "definition": {
+      "ja": "勇気を正しいことのために行動する姿勢として論じます。",
+      "en": "Nitobe relates courage to action guided by a sense of right."
+    },
+    "historical_context": {
+      "ja": "明治期に武士の倫理を海外へ紹介した著作です。",
+      "en": "A Meiji-era account of warrior ethics addressed to an international readership."
+    },
+    "application": {
+      "ja": "難しい報告をする前に事実と相談先を整理します。",
+      "en": "Before raising a difficult issue, organize facts and identify support."
+    },
+    "interpretation": {
+      "ja": "勇気には危険を見極める判断も含めて考えられます。",
+      "en": "Consider courage alongside careful assessment of risk."
+    },
+    "limitations": {
+      "ja": "危険を負うこと自体を求める考えには注意します。",
+      "en": "Taking risks is not inherently desirable."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.nitobe-benevolence",
+    "concept_id": "public.nitobe-benevolence",
+    "domain": "classics",
+    "tradition": "Bushido, the Soul of Japan",
+    "author": "Inazo Nitobe",
+    "source_type": "classical_primary",
+    "publication_title": "Bushido, the Soul of Japan",
+    "source_reference": "Benevolence, the Feeling of Distress",
+    "source_url": "https://www.gutenberg.org/ebooks/12096",
+    "localized_terms": {
+      "ja": [
+        "仁と他者への配慮",
+        "Inazo Nitobe"
+      ],
+      "en": [
+        "Benevolence and care",
+        "Bushido, the Soul of Japan"
+      ]
+    },
+    "title": {
+      "ja": "仁と他者への配慮",
+      "en": "Benevolence and care"
+    },
+    "summary": {
+      "ja": "力を持つ者が他者の苦しみに心を向けることを重視します。",
+      "en": "Nitobe emphasizes attention to others' distress among those with power."
+    },
+    "definition": {
+      "ja": "力を持つ者が他者の苦しみに心を向けることを重視します。",
+      "en": "Nitobe emphasizes attention to others' distress among those with power."
+    },
+    "historical_context": {
+      "ja": "明治期に武士の倫理を海外へ紹介した著作です。",
+      "en": "A Meiji-era account of warrior ethics addressed to an international readership."
+    },
+    "application": {
+      "ja": "指導する立場なら相手が困っている点を尋ねます。",
+      "en": "If you lead others, ask what difficulties they face."
+    },
+    "interpretation": {
+      "ja": "配慮を権限の使い方として検討できます。",
+      "en": "Consider care as a responsibility in exercising authority."
+    },
+    "limitations": {
+      "ja": "善意が相手の意思を押し流さないようにします。",
+      "en": "Good intentions can still override another person's wishes."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.nitobe-politeness",
+    "concept_id": "public.nitobe-politeness",
+    "domain": "classics",
+    "tradition": "Bushido, the Soul of Japan",
+    "author": "Inazo Nitobe",
+    "source_type": "classical_primary",
+    "publication_title": "Bushido, the Soul of Japan",
+    "source_reference": "Politeness",
+    "source_url": "https://www.gutenberg.org/ebooks/12096",
+    "localized_terms": {
+      "ja": [
+        "礼儀と敬意",
+        "Inazo Nitobe"
+      ],
+      "en": [
+        "Courtesy and respect",
+        "Bushido, the Soul of Japan"
+      ]
+    },
+    "title": {
+      "ja": "礼儀と敬意",
+      "en": "Courtesy and respect"
+    },
+    "summary": {
+      "ja": "礼儀を他者への心配りと結びつけて説明します。",
+      "en": "Nitobe connects courtesy with consideration for others."
+    },
+    "definition": {
+      "ja": "礼儀を他者への心配りと結びつけて説明します。",
+      "en": "Nitobe connects courtesy with consideration for others."
+    },
+    "historical_context": {
+      "ja": "明治期に武士の倫理を海外へ紹介した著作です。",
+      "en": "A Meiji-era account of warrior ethics addressed to an international readership."
+    },
+    "application": {
+      "ja": "会話で相手の話を遮らず、理解を確かめます。",
+      "en": "Let others finish and check your understanding."
+    },
+    "interpretation": {
+      "ja": "形式が相手への敬意を伝える働きを考えます。",
+      "en": "Consider how conventions can communicate respect."
+    },
+    "limitations": {
+      "ja": "慣習は文化や場面によって異なります。",
+      "en": "Conventions vary across cultures and situations."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.nitobe-truth",
+    "concept_id": "public.nitobe-truth",
+    "domain": "classics",
+    "tradition": "Bushido, the Soul of Japan",
+    "author": "Inazo Nitobe",
+    "source_type": "classical_primary",
+    "publication_title": "Bushido, the Soul of Japan",
+    "source_reference": "Veracity or Truthfulness",
+    "source_url": "https://www.gutenberg.org/ebooks/12096",
+    "localized_terms": {
+      "ja": [
+        "誠実さと言葉",
+        "Inazo Nitobe"
+      ],
+      "en": [
+        "Truthfulness in speech",
+        "Bushido, the Soul of Japan"
+      ]
+    },
+    "title": {
+      "ja": "誠実さと言葉",
+      "en": "Truthfulness in speech"
+    },
+    "summary": {
+      "ja": "言葉の信頼性と誠実さを武士道の徳として扱います。",
+      "en": "Nitobe treats reliability in speech as a virtue of bushido."
+    },
+    "definition": {
+      "ja": "言葉の信頼性と誠実さを武士道の徳として扱います。",
+      "en": "Nitobe treats reliability in speech as a virtue of bushido."
+    },
+    "historical_context": {
+      "ja": "明治期に武士の倫理を海外へ紹介した著作です。",
+      "en": "A Meiji-era account of warrior ethics addressed to an international readership."
+    },
+    "application": {
+      "ja": "約束の条件と不確かな点を明確に伝えます。",
+      "en": "State the conditions of a promise and what remains uncertain."
+    },
+    "interpretation": {
+      "ja": "信頼は言葉と行動の一致から育つと考えられます。",
+      "en": "Consider how consistency between words and actions builds trust."
+    },
+    "limitations": {
+      "ja": "沈黙が必要な守秘義務や安全への配慮もあります。",
+      "en": "Confidentiality and safety may sometimes require silence."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.nitobe-education",
+    "concept_id": "public.nitobe-education",
+    "domain": "classics",
+    "tradition": "Bushido, the Soul of Japan",
+    "author": "Inazo Nitobe",
+    "source_type": "classical_primary",
+    "publication_title": "Bushido, the Soul of Japan",
+    "source_reference": "Education and Training of a Samurai",
+    "source_url": "https://www.gutenberg.org/ebooks/12096",
+    "localized_terms": {
+      "ja": [
+        "教育と人格形成",
+        "Inazo Nitobe"
+      ],
+      "en": [
+        "Education and character",
+        "Bushido, the Soul of Japan"
+      ]
+    },
+    "title": {
+      "ja": "教育と人格形成",
+      "en": "Education and character"
+    },
+    "summary": {
+      "ja": "武士の教育を知識、習慣、人格形成の関係から描きます。",
+      "en": "Nitobe describes warrior education through knowledge, habits and character."
+    },
+    "definition": {
+      "ja": "武士の教育を知識、習慣、人格形成の関係から描きます。",
+      "en": "Nitobe describes warrior education through knowledge, habits and character."
+    },
+    "historical_context": {
+      "ja": "明治期に武士の倫理を海外へ紹介した著作です。",
+      "en": "A Meiji-era account of warrior ethics addressed to an international readership."
+    },
+    "application": {
+      "ja": "学んだ内容を一つ選び、実際の行動で試します。",
+      "en": "Choose one lesson and test it in practice."
+    },
+    "interpretation": {
+      "ja": "教育の目的を技能と判断の両面から考えます。",
+      "en": "Consider education in terms of both skill and judgment."
+    },
+    "limitations": {
+      "ja": "当時の身分や性別による制約も踏まえて読みます。",
+      "en": "Read in light of historical restrictions of class and gender."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.bacon-studies",
+    "concept_id": "public.bacon-studies",
+    "domain": "classics",
+    "tradition": "Essays or Counsels, Civil and Moral",
+    "author": "Francis Bacon",
+    "source_type": "classical_primary",
+    "publication_title": "Essays or Counsels, Civil and Moral",
+    "source_reference": "Of Studies",
+    "source_url": "https://www.gutenberg.org/ebooks/575",
+    "localized_terms": {
+      "ja": [
+        "学びと経験",
+        "Francis Bacon"
+      ],
+      "en": [
+        "Study and experience",
+        "Essays or Counsels, Civil and Moral"
+      ]
+    },
+    "title": {
+      "ja": "学びと経験",
+      "en": "Study and experience"
+    },
+    "summary": {
+      "ja": "学問の効用を論じ、経験によって学びを具体化する必要を示します。",
+      "en": "Bacon discusses the uses of study and the role of experience in applying it."
+    },
+    "definition": {
+      "ja": "学問の効用を論じ、経験によって学びを具体化する必要を示します。",
+      "en": "Bacon discusses the uses of study and the role of experience in applying it."
+    },
+    "historical_context": {
+      "ja": "近世イングランドの政治家・思想家による随筆です。",
+      "en": "Essays by an early modern English statesman and philosopher."
+    },
+    "application": {
+      "ja": "読んだ考えを小さな実験に使い、結果を記録します。",
+      "en": "Try a learned idea in a small experiment and record the result."
+    },
+    "interpretation": {
+      "ja": "知識を現場の事情に照らして判断する視点です。",
+      "en": "Use experience to judge how knowledge fits a situation."
+    },
+    "limitations": {
+      "ja": "経験にも偏りがあるため複数の根拠を確かめます。",
+      "en": "Experience can be biased, so check multiple sources of evidence."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.bacon-friendship",
+    "concept_id": "public.bacon-friendship",
+    "domain": "classics",
+    "tradition": "Essays or Counsels, Civil and Moral",
+    "author": "Francis Bacon",
+    "source_type": "classical_primary",
+    "publication_title": "Essays or Counsels, Civil and Moral",
+    "source_reference": "Of Friendship",
+    "source_url": "https://www.gutenberg.org/ebooks/575",
+    "localized_terms": {
+      "ja": [
+        "友情と助言",
+        "Francis Bacon"
+      ],
+      "en": [
+        "Friendship and counsel",
+        "Essays or Counsels, Civil and Moral"
+      ]
+    },
+    "title": {
+      "ja": "友情と助言",
+      "en": "Friendship and counsel"
+    },
+    "summary": {
+      "ja": "友情が気持ちの共有や率直な助言を支えると論じます。",
+      "en": "Bacon explores friendship as a source of emotional support and candid counsel."
+    },
+    "definition": {
+      "ja": "友情が気持ちの共有や率直な助言を支えると論じます。",
+      "en": "Bacon explores friendship as a source of emotional support and candid counsel."
+    },
+    "historical_context": {
+      "ja": "近世イングランドの政治家・思想家による随筆です。",
+      "en": "Essays by an early modern English statesman and philosopher."
+    },
+    "application": {
+      "ja": "信頼できる人に相談し、異なる見方を聞きます。",
+      "en": "Ask a trusted person for a different perspective."
+    },
+    "interpretation": {
+      "ja": "助言を受けることで考えを整理できる場合があります。",
+      "en": "Receiving advice can help clarify one's thinking."
+    },
+    "limitations": {
+      "ja": "相談相手の負担や秘密にも配慮します。",
+      "en": "Respect the listener's capacity and the privacy of the discussion."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.bacon-counsel",
+    "concept_id": "public.bacon-counsel",
+    "domain": "classics",
+    "tradition": "Essays or Counsels, Civil and Moral",
+    "author": "Francis Bacon",
+    "source_type": "classical_primary",
+    "publication_title": "Essays or Counsels, Civil and Moral",
+    "source_reference": "Of Counsel",
+    "source_url": "https://www.gutenberg.org/ebooks/575",
+    "localized_terms": {
+      "ja": [
+        "助言と意思決定",
+        "Francis Bacon"
+      ],
+      "en": [
+        "Counsel and decisions",
+        "Essays or Counsels, Civil and Moral"
+      ]
+    },
+    "title": {
+      "ja": "助言と意思決定",
+      "en": "Counsel and decisions"
+    },
+    "summary": {
+      "ja": "権力者が助言を得る利点と、助言者の利害の問題を検討します。",
+      "en": "Bacon examines the value of counsel and the interests of advisers."
+    },
+    "definition": {
+      "ja": "権力者が助言を得る利点と、助言者の利害の問題を検討します。",
+      "en": "Bacon examines the value of counsel and the interests of advisers."
+    },
+    "historical_context": {
+      "ja": "近世イングランドの政治家・思想家による随筆です。",
+      "en": "Essays by an early modern English statesman and philosopher."
+    },
+    "application": {
+      "ja": "重要な判断では複数の意見と利害関係を確認します。",
+      "en": "For an important decision, seek several views and identify interests."
+    },
+    "interpretation": {
+      "ja": "助言の質は意見の数や独立性にも関わります。",
+      "en": "The independence of advice can matter alongside the number of views."
+    },
+    "limitations": {
+      "ja": "宮廷政治の文脈を踏まえ、現代の組織に慎重に応用します。",
+      "en": "Apply cautiously outside the original context of court politics."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.bacon-delays",
+    "concept_id": "public.bacon-delays",
+    "domain": "classics",
+    "tradition": "Essays or Counsels, Civil and Moral",
+    "author": "Francis Bacon",
+    "source_type": "classical_primary",
+    "publication_title": "Essays or Counsels, Civil and Moral",
+    "source_reference": "Of Delays",
+    "source_url": "https://www.gutenberg.org/ebooks/575",
+    "localized_terms": {
+      "ja": [
+        "判断の時機",
+        "Francis Bacon"
+      ],
+      "en": [
+        "Timing a decision",
+        "Essays or Counsels, Civil and Moral"
+      ]
+    },
+    "title": {
+      "ja": "判断の時機",
+      "en": "Timing a decision"
+    },
+    "summary": {
+      "ja": "行動の時機を見極める難しさを論じます。",
+      "en": "Bacon considers the difficulty of judging when to act."
+    },
+    "definition": {
+      "ja": "行動の時機を見極める難しさを論じます。",
+      "en": "Bacon considers the difficulty of judging when to act."
+    },
+    "historical_context": {
+      "ja": "近世イングランドの政治家・思想家による随筆です。",
+      "en": "Essays by an early modern English statesman and philosopher."
+    },
+    "application": {
+      "ja": "待つ場合の利点と損失に期限を設けて整理します。",
+      "en": "Set a deadline and weigh the gains and costs of waiting."
+    },
+    "interpretation": {
+      "ja": "早すぎる判断と遅れの双方を検討できます。",
+      "en": "Consider the costs of both haste and delay."
+    },
+    "limitations": {
+      "ja": "緊急時には熟慮に使える時間が限られます。",
+      "en": "Urgent situations may leave little time for reflection."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.dhamma-advice",
+    "concept_id": "public.dhamma-advice",
+    "domain": "classics",
+    "tradition": "Dhammapada",
+    "author": "Buddhist tradition",
+    "source_type": "classical_primary",
+    "publication_title": "Dhammapada",
+    "source_reference": "Verses 76–77",
+    "source_url": "https://www.gutenberg.org/ebooks/2017",
+    "localized_terms": {
+      "ja": [
+        "耳の痛い助言",
+        "Buddhist tradition"
+      ],
+      "en": [
+        "Receiving correction",
+        "Dhammapada"
+      ]
+    },
+    "title": {
+      "ja": "耳の痛い助言",
+      "en": "Receiving correction"
+    },
+    "summary": {
+      "ja": "誤りを指摘してくれる賢い人の価値を説きます。",
+      "en": "These verses value wise companions who point out mistakes."
+    },
+    "definition": {
+      "ja": "誤りを指摘してくれる賢い人の価値を説きます。",
+      "en": "These verses value wise companions who point out mistakes."
+    },
+    "historical_context": {
+      "ja": "初期仏教の教えを伝える偈の集成です。",
+      "en": "A collection of verses conveying early Buddhist teachings."
+    },
+    "application": {
+      "ja": "指摘を受けたら具体例を尋ね、改善点を整理します。",
+      "en": "When corrected, ask for an example and identify a possible improvement."
+    },
+    "interpretation": {
+      "ja": "助言を学びの機会として受け取る視点です。",
+      "en": "Consider correction as an opportunity for learning."
+    },
+    "limitations": {
+      "ja": "侮辱や不当な批判を受け入れる必要はありません。",
+      "en": "There is no obligation to accept abuse or unfair criticism."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.dhamma-self-practice",
+    "concept_id": "public.dhamma-self-practice",
+    "domain": "classics",
+    "tradition": "Dhammapada",
+    "author": "Buddhist tradition",
+    "source_type": "classical_primary",
+    "publication_title": "Dhammapada",
+    "source_reference": "Verses 158–159",
+    "source_url": "https://www.gutenberg.org/ebooks/2017",
+    "localized_terms": {
+      "ja": [
+        "自ら実践する",
+        "Buddhist tradition"
+      ],
+      "en": [
+        "Practicing what one teaches",
+        "Dhammapada"
+      ]
+    },
+    "title": {
+      "ja": "自ら実践する",
+      "en": "Practicing what one teaches"
+    },
+    "summary": {
+      "ja": "他者を教える前に自分の行いを整えることを説きます。",
+      "en": "These verses emphasize putting one's own conduct in order before teaching others."
+    },
+    "definition": {
+      "ja": "他者を教える前に自分の行いを整えることを説きます。",
+      "en": "These verses emphasize putting one's own conduct in order before teaching others."
+    },
+    "historical_context": {
+      "ja": "初期仏教の教えを伝える偈の集成です。",
+      "en": "A collection of verses conveying early Buddhist teachings."
+    },
+    "application": {
+      "ja": "人に勧める習慣を自分でも試し、難しさを記録します。",
+      "en": "Try a habit you recommend and note its difficulties."
+    },
+    "interpretation": {
+      "ja": "言葉と行動の関係を振り返る助けになります。",
+      "en": "Reflect on the relationship between words and conduct."
+    },
+    "limitations": {
+      "ja": "完全さを求めて必要な助言を控える必要はありません。",
+      "en": "Imperfection need not prevent offering needed advice."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.dhamma-thought",
+    "concept_id": "public.dhamma-thought",
+    "domain": "classics",
+    "tradition": "Dhammapada",
+    "author": "Buddhist tradition",
+    "source_type": "classical_primary",
+    "publication_title": "Dhammapada",
+    "source_reference": "Verses 33–36",
+    "source_url": "https://www.gutenberg.org/ebooks/2017",
+    "localized_terms": {
+      "ja": [
+        "心の動きへの注意",
+        "Buddhist tradition"
+      ],
+      "en": [
+        "Attention to thought",
+        "Dhammapada"
+      ]
+    },
+    "title": {
+      "ja": "心の動きへの注意",
+      "en": "Attention to thought"
+    },
+    "summary": {
+      "ja": "移ろいやすい心を注意深く見守ることを説きます。",
+      "en": "These verses describe the importance of attending to a restless mind."
+    },
+    "definition": {
+      "ja": "移ろいやすい心を注意深く見守ることを説きます。",
+      "en": "These verses describe the importance of attending to a restless mind."
+    },
+    "historical_context": {
+      "ja": "初期仏教の教えを伝える偈の集成です。",
+      "en": "A collection of verses conveying early Buddhist teachings."
+    },
+    "application": {
+      "ja": "気が散ったとき、何に注意が向いたか静かに確認します。",
+      "en": "When distracted, quietly notice where your attention went."
+    },
+    "interpretation": {
+      "ja": "反応に気づくことで次の行動を選び直せます。",
+      "en": "Noticing a reaction may create room to choose the next action."
+    },
+    "limitations": {
+      "ja": "宗教的な修行の文脈があり、医療的助言ではありません。",
+      "en": "The verses come from a religious practice and do not provide medical advice."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.dhamma-wise",
+    "concept_id": "public.dhamma-wise",
+    "domain": "classics",
+    "tradition": "Dhammapada",
+    "author": "Buddhist tradition",
+    "source_type": "classical_primary",
+    "publication_title": "Dhammapada",
+    "source_reference": "Verses 80–81",
+    "source_url": "https://www.gutenberg.org/ebooks/2017",
+    "localized_terms": {
+      "ja": [
+        "修養と心の安定",
+        "Buddhist tradition"
+      ],
+      "en": [
+        "Cultivation and steadiness",
+        "Dhammapada"
+      ]
+    },
+    "title": {
+      "ja": "修養と心の安定",
+      "en": "Cultivation and steadiness"
+    },
+    "summary": {
+      "ja": "賢い人が自分を整えることを職人の仕事などにたとえます。",
+      "en": "The verses use craft imagery to describe the wise shaping themselves."
+    },
+    "definition": {
+      "ja": "賢い人が自分を整えることを職人の仕事などにたとえます。",
+      "en": "The verses use craft imagery to describe the wise shaping themselves."
+    },
+    "historical_context": {
+      "ja": "初期仏教の教えを伝える偈の集成です。",
+      "en": "A collection of verses conveying early Buddhist teachings."
+    },
+    "application": {
+      "ja": "一日の終わりに、落ち着いて対応できた場面を振り返ります。",
+      "en": "At day's end, recall a situation you handled calmly."
+    },
+    "interpretation": {
+      "ja": "習慣を少しずつ育てる比喩として読めます。",
+      "en": "Read the imagery as an invitation to cultivate habits gradually."
+    },
+    "limitations": {
+      "ja": "感情の抑圧を求める根拠にはしません。",
+      "en": "This need not imply suppressing emotions."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "New explanation; linked editions have separate terms."
+  },
+  {
+    "id": "public.f-practical",
+    "concept_id": "public.f-practical",
+    "domain": "classics",
+    "tradition": "An Encouragement of Learning",
+    "author": "Yukichi Fukuzawa",
+    "source_type": "classical_primary",
+    "publication_title": "An Encouragement of Learning",
+    "source_reference": "First section",
+    "source_url": "https://www.aozora.gr.jp/cards/000296/files/47061_29420.html",
+    "localized_terms": {
+      "ja": [
+        "生活に役立つ学び",
+        "Yukichi Fukuzawa"
+      ],
+      "en": [
+        "Practical learning",
+        "An Encouragement of Learning"
+      ]
+    },
+    "title": {
+      "ja": "生活に役立つ学び",
+      "en": "Practical learning"
+    },
+    "summary": {
+      "ja": "読み書きや計算から社会を理解する学問まで、日々に根ざす学びを勧めます。",
+      "en": "Fukuzawa advocates learning grounded in everyday life, from literacy and arithmetic to understanding society."
+    },
+    "definition": {
+      "ja": "読み書きや計算から社会を理解する学問まで、日々に根ざす学びを勧めます。",
+      "en": "Fukuzawa advocates learning grounded in everyday life, from literacy and arithmetic to understanding society."
+    },
+    "historical_context": {
+      "ja": "明治期の教育と独立を論じた著作です。",
+      "en": "A Meiji-era work on education and independence."
+    },
+    "application": {
+      "ja": "学んだ知識を家計や仕事の判断に一度使ってみます。",
+      "en": "Use a newly learned idea in a household or work decision."
+    },
+    "interpretation": {
+      "ja": "学びを実際の判断に結びつける視点です。",
+      "en": "Connect learning with practical judgment."
+    },
+    "limitations": {
+      "ja": "学ぶ機会の格差も考慮します。",
+      "en": "Consider unequal access to education."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.f-inquiry",
+    "concept_id": "public.f-inquiry",
+    "domain": "classics",
+    "tradition": "An Encouragement of Learning",
+    "author": "Yukichi Fukuzawa",
+    "source_type": "classical_primary",
+    "publication_title": "An Encouragement of Learning",
+    "source_reference": "Second section",
+    "source_url": "https://www.aozora.gr.jp/cards/000296/files/47061_29420.html",
+    "localized_terms": {
+      "ja": [
+        "見聞を広げる",
+        "Yukichi Fukuzawa"
+      ],
+      "en": [
+        "Broadening inquiry",
+        "An Encouragement of Learning"
+      ]
+    },
+    "title": {
+      "ja": "見聞を広げる",
+      "en": "Broadening inquiry"
+    },
+    "summary": {
+      "ja": "人の話を聞き、自分で工夫し、本を読むことを知識を広げる方法に挙げます。",
+      "en": "He identifies listening, independent inquiry and reading as ways to broaden knowledge."
+    },
+    "definition": {
+      "ja": "人の話を聞き、自分で工夫し、本を読むことを知識を広げる方法に挙げます。",
+      "en": "He identifies listening, independent inquiry and reading as ways to broaden knowledge."
+    },
+    "historical_context": {
+      "ja": "明治期の教育と独立を論じた著作です。",
+      "en": "A Meiji-era work on education and independence."
+    },
+    "application": {
+      "ja": "一つの疑問を資料と対話の両方で確かめます。",
+      "en": "Explore one question through both reading and conversation."
+    },
+    "interpretation": {
+      "ja": "異なる方法の結果を照らし合わせると理解を深められます。",
+      "en": "Comparing methods can deepen understanding."
+    },
+    "limitations": {
+      "ja": "伝聞の信頼性は別途確かめます。",
+      "en": "Check the reliability of secondhand claims."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.f-society",
+    "concept_id": "public.f-society",
+    "domain": "classics",
+    "tradition": "An Encouragement of Learning",
+    "author": "Yukichi Fukuzawa",
+    "source_type": "classical_primary",
+    "publication_title": "An Encouragement of Learning",
+    "source_reference": "Tenth section",
+    "source_url": "https://www.aozora.gr.jp/cards/000296/files/47061_29420.html",
+    "localized_terms": {
+      "ja": [
+        "学びと社会への参加",
+        "Yukichi Fukuzawa"
+      ],
+      "en": [
+        "Learning and civic participation",
+        "An Encouragement of Learning"
+      ]
+    },
+    "title": {
+      "ja": "学びと社会への参加",
+      "en": "Learning and civic participation"
+    },
+    "summary": {
+      "ja": "家の暮らしを支えることから社会の営みに関わることへ視野を広げます。",
+      "en": "He extends the purpose of learning from household livelihood toward participation in society."
+    },
+    "definition": {
+      "ja": "家の暮らしを支えることから社会の営みに関わることへ視野を広げます。",
+      "en": "He extends the purpose of learning from household livelihood toward participation in society."
+    },
+    "historical_context": {
+      "ja": "明治期の教育と独立を論じた著作です。",
+      "en": "A Meiji-era work on education and independence."
+    },
+    "application": {
+      "ja": "地域の課題を一つ調べ、参加できる方法を探します。",
+      "en": "Explore one local issue and a feasible way to participate."
+    },
+    "interpretation": {
+      "ja": "個人の成長と公共への関わりを結びつけます。",
+      "en": "Consider how personal development can connect with public life."
+    },
+    "limitations": {
+      "ja": "参加の形は体力や生活状況に応じて選べます。",
+      "en": "Participation can vary with health and circumstances."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.f-school",
+    "concept_id": "public.f-school",
+    "domain": "classics",
+    "tradition": "On Schools",
+    "author": "Yukichi Fukuzawa",
+    "source_type": "classical_primary",
+    "publication_title": "On Schools",
+    "source_reference": "On Schools",
+    "source_url": "https://www.aozora.gr.jp/cards/000296/files/47149_27961.html",
+    "localized_terms": {
+      "ja": [
+        "学びやすい教育",
+        "Yukichi Fukuzawa"
+      ],
+      "en": [
+        "Accessible education",
+        "An Encouragement of Learning"
+      ]
+    },
+    "title": {
+      "ja": "学びやすい教育",
+      "en": "Accessible education"
+    },
+    "summary": {
+      "ja": "『学校の説』では多様な生活の人に翻訳を通じて学ぶ道を開くことを論じます。",
+      "en": "In On Schools he considers translation a way to make learning accessible to people with varied circumstances."
+    },
+    "definition": {
+      "ja": "『学校の説』では多様な生活の人に翻訳を通じて学ぶ道を開くことを論じます。",
+      "en": "In On Schools he considers translation a way to make learning accessible to people with varied circumstances."
+    },
+    "historical_context": {
+      "ja": "明治期の教育と独立を論じた著作です。",
+      "en": "A Meiji-era work on education and independence."
+    },
+    "application": {
+      "ja": "専門用語を日常の言葉に直して説明します。",
+      "en": "Explain a technical term in everyday language."
+    },
+    "interpretation": {
+      "ja": "学ぶ入口を広げることも教育の役割です。",
+      "en": "Opening routes into learning is part of education."
+    },
+    "limitations": {
+      "ja": "当時の西洋学重視という背景も踏まえます。",
+      "en": "Read with attention to his emphasis on Western learning."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.h-flow",
+    "concept_id": "public.h-flow",
+    "domain": "classics",
+    "tradition": "Hojoki",
+    "author": "Kamo no Chomei",
+    "source_type": "classical_primary",
+    "publication_title": "Hojoki",
+    "source_reference": "Opening",
+    "source_url": "https://www.aozora.gr.jp/cards/000196/files/975_15935.html",
+    "localized_terms": {
+      "ja": [
+        "変化と暮らし",
+        "Kamo no Chomei"
+      ],
+      "en": [
+        "Change and dwelling",
+        "Hojoki"
+      ]
+    },
+    "title": {
+      "ja": "変化と暮らし",
+      "en": "Change and dwelling"
+    },
+    "summary": {
+      "ja": "川の流れと移り変わる水に重ねて、人や住まいの変化を見つめます。",
+      "en": "The opening compares changing water in a river with the impermanence of people and dwellings."
+    },
+    "definition": {
+      "ja": "川の流れと移り変わる水に重ねて、人や住まいの変化を見つめます。",
+      "en": "The opening compares changing water in a river with the impermanence of people and dwellings."
+    },
+    "historical_context": {
+      "ja": "中世の随筆で、災害や庵での暮らしを振り返ります。",
+      "en": "A medieval Japanese essay reflecting on disasters and life in a small dwelling."
+    },
+    "application": {
+      "ja": "変わったことと続いていることを一つずつ書きます。",
+      "en": "Note one thing that changed and one that endured."
+    },
+    "interpretation": {
+      "ja": "安定と思えるものの中にも変化を見いだせます。",
+      "en": "Look for change within things that appear stable."
+    },
+    "limitations": {
+      "ja": "変化を受け入れることと被害を放置することは別です。",
+      "en": "Accepting change does not mean neglecting harm."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.h-disaster",
+    "concept_id": "public.h-disaster",
+    "domain": "classics",
+    "tradition": "Hojoki",
+    "author": "Kamo no Chomei",
+    "source_type": "classical_primary",
+    "publication_title": "Hojoki",
+    "source_reference": "Accounts of disasters",
+    "source_url": "https://www.aozora.gr.jp/cards/000196/files/975_15935.html",
+    "localized_terms": {
+      "ja": [
+        "災害と生活のもろさ",
+        "Kamo no Chomei"
+      ],
+      "en": [
+        "Disaster and vulnerability",
+        "Hojoki"
+      ]
+    },
+    "title": {
+      "ja": "災害と生活のもろさ",
+      "en": "Disaster and vulnerability"
+    },
+    "summary": {
+      "ja": "火災、飢饉、地震などを通じて暮らしの基盤が崩れる様子を記します。",
+      "en": "Accounts of fire, famine and earthquake portray the fragility of everyday life."
+    },
+    "definition": {
+      "ja": "火災、飢饉、地震などを通じて暮らしの基盤が崩れる様子を記します。",
+      "en": "Accounts of fire, famine and earthquake portray the fragility of everyday life."
+    },
+    "historical_context": {
+      "ja": "中世の随筆で、災害や庵での暮らしを振り返ります。",
+      "en": "A medieval Japanese essay reflecting on disasters and life in a small dwelling."
+    },
+    "application": {
+      "ja": "非常時に頼れる人と連絡方法を確認します。",
+      "en": "Identify a trusted contact and how to reach them in an emergency."
+    },
+    "interpretation": {
+      "ja": "暮らしを支える条件を具体的に考える契機になります。",
+      "en": "Reflect on the conditions that sustain daily life."
+    },
+    "limitations": {
+      "ja": "災害の記述は著者の視点によるものです。",
+      "en": "The accounts reflect the author's perspective."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.h-hut",
+    "concept_id": "public.h-hut",
+    "domain": "classics",
+    "tradition": "Hojoki",
+    "author": "Kamo no Chomei",
+    "source_type": "classical_primary",
+    "publication_title": "Hojoki",
+    "source_reference": "Description of the hut",
+    "source_url": "https://www.aozora.gr.jp/cards/000196/files/975_15935.html",
+    "localized_terms": {
+      "ja": [
+        "小さな住まいと充足",
+        "Kamo no Chomei"
+      ],
+      "en": [
+        "Sufficiency in a small dwelling",
+        "Hojoki"
+      ]
+    },
+    "title": {
+      "ja": "小さな住まいと充足",
+      "en": "Sufficiency in a small dwelling"
+    },
+    "summary": {
+      "ja": "小さな庵での暮らしと、音楽や自然に親しむ時間を描きます。",
+      "en": "The essay describes a small dwelling and enjoyment of music and nature."
+    },
+    "definition": {
+      "ja": "小さな庵での暮らしと、音楽や自然に親しむ時間を描きます。",
+      "en": "The essay describes a small dwelling and enjoyment of music and nature."
+    },
+    "historical_context": {
+      "ja": "中世の随筆で、災害や庵での暮らしを振り返ります。",
+      "en": "A medieval Japanese essay reflecting on disasters and life in a small dwelling."
+    },
+    "application": {
+      "ja": "負担を減らせる持ち物や予定を一つ見直します。",
+      "en": "Review one possession or commitment that adds avoidable burden."
+    },
+    "interpretation": {
+      "ja": "充足を得る条件を所有の量から離れて考えます。",
+      "en": "Consider sources of satisfaction beyond the amount one owns."
+    },
+    "limitations": {
+      "ja": "隠遁は誰にでも可能な暮らしではありません。",
+      "en": "Retreat is not feasible for everyone."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.h-attachment",
+    "concept_id": "public.h-attachment",
+    "domain": "classics",
+    "tradition": "Hojoki",
+    "author": "Kamo no Chomei",
+    "source_type": "classical_primary",
+    "publication_title": "Hojoki",
+    "source_reference": "Closing reflection",
+    "source_url": "https://www.aozora.gr.jp/cards/000196/files/975_15935.html",
+    "localized_terms": {
+      "ja": [
+        "隠遁への問い直し",
+        "Kamo no Chomei"
+      ],
+      "en": [
+        "Questioning retreat",
+        "Hojoki"
+      ]
+    },
+    "title": {
+      "ja": "隠遁への問い直し",
+      "en": "Questioning retreat"
+    },
+    "summary": {
+      "ja": "結びでは庵への愛着や隠遁の心構えを自ら問い直します。",
+      "en": "The closing reflection questions attachment to the hut and the motives for retreat."
+    },
+    "definition": {
+      "ja": "結びでは庵への愛着や隠遁の心構えを自ら問い直します。",
+      "en": "The closing reflection questions attachment to the hut and the motives for retreat."
+    },
+    "historical_context": {
+      "ja": "中世の随筆で、災害や庵での暮らしを振り返ります。",
+      "en": "A medieval Japanese essay reflecting on disasters and life in a small dwelling."
+    },
+    "application": {
+      "ja": "気に入った習慣が義務になっていないか振り返ります。",
+      "en": "Consider whether a cherished routine has become a burden."
+    },
+    "interpretation": {
+      "ja": "自分の選択にも批判的な目を向ける読み方です。",
+      "en": "Read as an invitation to examine one's own choices."
+    },
+    "limitations": {
+      "ja": "仏教的な自己省察の文脈があります。",
+      "en": "The reflection belongs to a Buddhist context."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.m-ox",
+    "concept_id": "public.m-ox",
+    "domain": "classics",
+    "tradition": "Mengzi",
+    "author": "Mencius",
+    "source_type": "classical_primary",
+    "publication_title": "Mengzi",
+    "source_reference": "1A.7",
+    "source_url": "https://ctext.org/mengzi/liang-hui-wang-i",
+    "localized_terms": {
+      "ja": [
+        "思いやりを広げる",
+        "Mencius"
+      ],
+      "en": [
+        "Extending compassion",
+        "Mengzi"
+      ]
+    },
+    "title": {
+      "ja": "思いやりを広げる",
+      "en": "Extending compassion"
+    },
+    "summary": {
+      "ja": "斉の王が牛を見て抱いた憐れみを、民への配慮につなげる対話です。",
+      "en": "Mencius asks a king to extend compassion shown toward an ox to his people."
+    },
+    "definition": {
+      "ja": "斉の王が牛を見て抱いた憐れみを、民への配慮につなげる対話です。",
+      "en": "Mencius asks a king to extend compassion shown toward an ox to his people."
+    },
+    "historical_context": {
+      "ja": "戦国時代の対話を伝える儒家の古典です。",
+      "en": "A Confucian classic preserving dialogues from the Warring States period."
+    },
+    "application": {
+      "ja": "身近な人への配慮を、見えにくい立場の人にも向けます。",
+      "en": "Extend care for someone nearby to people whose needs are less visible."
+    },
+    "interpretation": {
+      "ja": "感情を公共の判断へ広げる問いとして読めます。",
+      "en": "Read as a question about extending feeling into public judgment."
+    },
+    "limitations": {
+      "ja": "共感だけで公平な制度が整うとは限りません。",
+      "en": "Empathy alone may not produce fair institutions."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.m-sprouts",
+    "concept_id": "public.m-sprouts",
+    "domain": "classics",
+    "tradition": "Mengzi",
+    "author": "Mencius",
+    "source_type": "classical_primary",
+    "publication_title": "Mengzi",
+    "source_reference": "2A.6",
+    "source_url": "https://ctext.org/mengzi",
+    "localized_terms": {
+      "ja": [
+        "徳の芽を育てる",
+        "Mencius"
+      ],
+      "en": [
+        "Cultivating moral beginnings",
+        "Mengzi"
+      ]
+    },
+    "title": {
+      "ja": "徳の芽を育てる",
+      "en": "Cultivating moral beginnings"
+    },
+    "summary": {
+      "ja": "憐れみや羞恥などの心を、仁・義・礼・智の芽として説明します。",
+      "en": "Mencius describes feelings such as compassion and shame as beginnings of virtues."
+    },
+    "definition": {
+      "ja": "憐れみや羞恥などの心を、仁・義・礼・智の芽として説明します。",
+      "en": "Mencius describes feelings such as compassion and shame as beginnings of virtues."
+    },
+    "historical_context": {
+      "ja": "戦国時代の対話を伝える儒家の古典です。",
+      "en": "A Confucian classic preserving dialogues from the Warring States period."
+    },
+    "application": {
+      "ja": "人を助けたいと感じた場面と実際にできることを考えます。",
+      "en": "Recall a compassionate impulse and identify a feasible action."
+    },
+    "interpretation": {
+      "ja": "小さな反応を習慣へ育てる視点です。",
+      "en": "Consider how a small response can grow into a habit."
+    },
+    "limitations": {
+      "ja": "道徳心の成立についての哲学的な主張です。",
+      "en": "This is a philosophical account of moral development."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.m-water",
+    "concept_id": "public.m-water",
+    "domain": "classics",
+    "tradition": "Mengzi",
+    "author": "Mencius",
+    "source_type": "classical_primary",
+    "publication_title": "Mengzi",
+    "source_reference": "6A.2",
+    "source_url": "https://ctext.org/mengzi/gaozi-i",
+    "localized_terms": {
+      "ja": [
+        "環境と人の傾向",
+        "Mencius"
+      ],
+      "en": [
+        "Nature and conditions",
+        "Mengzi"
+      ]
+    },
+    "title": {
+      "ja": "環境と人の傾向",
+      "en": "Nature and conditions"
+    },
+    "summary": {
+      "ja": "水の流れの比喩を使い、人の善への傾向と外から加わる力を論じます。",
+      "en": "A water metaphor explores the tendency toward goodness and the effects of external pressure."
+    },
+    "definition": {
+      "ja": "水の流れの比喩を使い、人の善への傾向と外から加わる力を論じます。",
+      "en": "A water metaphor explores the tendency toward goodness and the effects of external pressure."
+    },
+    "historical_context": {
+      "ja": "戦国時代の対話を伝える儒家の古典です。",
+      "en": "A Confucian classic preserving dialogues from the Warring States period."
+    },
+    "application": {
+      "ja": "行動を評価するとき、周囲の圧力も確認します。",
+      "en": "When assessing conduct, also examine surrounding pressures."
+    },
+    "interpretation": {
+      "ja": "個人の選択と環境の関係を考えられます。",
+      "en": "Consider the relation between individual choices and conditions."
+    },
+    "limitations": {
+      "ja": "比喩は人間の性質を実証する証拠にはなりません。",
+      "en": "A metaphor is not empirical proof of human nature."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.m-mountain",
+    "concept_id": "public.m-mountain",
+    "domain": "classics",
+    "tradition": "Mengzi",
+    "author": "Mencius",
+    "source_type": "classical_primary",
+    "publication_title": "Mengzi",
+    "source_reference": "6A.8",
+    "source_url": "https://ctext.org/mengzi/gaozi-i",
+    "localized_terms": {
+      "ja": [
+        "環境と成長",
+        "Mencius"
+      ],
+      "en": [
+        "Conditions for growth",
+        "Mengzi"
+      ]
+    },
+    "title": {
+      "ja": "環境と成長",
+      "en": "Conditions for growth"
+    },
+    "summary": {
+      "ja": "牛山の木々が繰り返し伐採される話で、育つ条件と損なわれる過程を示します。",
+      "en": "The denuded Ox Mountain illustrates how repeated damage can obscure a capacity for growth."
+    },
+    "definition": {
+      "ja": "牛山の木々が繰り返し伐採される話で、育つ条件と損なわれる過程を示します。",
+      "en": "The denuded Ox Mountain illustrates how repeated damage can obscure a capacity for growth."
+    },
+    "historical_context": {
+      "ja": "戦国時代の対話を伝える儒家の古典です。",
+      "en": "A Confucian classic preserving dialogues from the Warring States period."
+    },
+    "application": {
+      "ja": "成長を妨げる負担を一つ減らせるか調べます。",
+      "en": "Look for one recurring burden that could be reduced."
+    },
+    "interpretation": {
+      "ja": "結果だけでなく育成環境にも目を向けます。",
+      "en": "Look at conditions for growth as well as outcomes."
+    },
+    "limitations": {
+      "ja": "個人の責任や社会制度の検討も必要です。",
+      "en": "Individual responsibility and institutions still require examination."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.s-time",
+    "concept_id": "public.s-time",
+    "domain": "classics",
+    "tradition": "Moral Letters to Lucilius",
+    "author": "Seneca",
+    "source_type": "classical_primary",
+    "publication_title": "Moral Letters to Lucilius",
+    "source_reference": "Letter 1",
+    "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1",
+    "localized_terms": {
+      "ja": [
+        "時間の使い方",
+        "Seneca"
+      ],
+      "en": [
+        "Using time",
+        "Moral Letters to Lucilius"
+      ]
+    },
+    "title": {
+      "ja": "時間の使い方",
+      "en": "Using time"
+    },
+    "summary": {
+      "ja": "時間が失われることを省み、自分の時間の扱いに注意を促します。",
+      "en": "Seneca urges attention to how time is spent and lost."
+    },
+    "definition": {
+      "ja": "時間が失われることを省み、自分の時間の扱いに注意を促します。",
+      "en": "Seneca urges attention to how time is spent and lost."
+    },
+    "historical_context": {
+      "ja": "ローマのストア派思想家による倫理的な書簡です。",
+      "en": "Ethical letters by a Roman Stoic philosopher."
+    },
+    "application": {
+      "ja": "一日の予定を振り返り、守りたい時間を一つ決めます。",
+      "en": "Review your day and choose one period to protect."
+    },
+    "interpretation": {
+      "ja": "時間の使い方と大切な価値の関係を考えます。",
+      "en": "Consider how time use reflects what matters."
+    },
+    "limitations": {
+      "ja": "仕事や介護など自由にできない時間もあります。",
+      "en": "Work and care can constrain control over time."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.s-reading",
+    "concept_id": "public.s-reading",
+    "domain": "classics",
+    "tradition": "Moral Letters to Lucilius",
+    "author": "Seneca",
+    "source_type": "classical_primary",
+    "publication_title": "Moral Letters to Lucilius",
+    "source_reference": "Letter 2",
+    "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_2",
+    "localized_terms": {
+      "ja": [
+        "読書を深める",
+        "Seneca"
+      ],
+      "en": [
+        "Reading deeply",
+        "Moral Letters to Lucilius"
+      ]
+    },
+    "title": {
+      "ja": "読書を深める",
+      "en": "Reading deeply"
+    },
+    "summary": {
+      "ja": "多くの本を急いで渡り歩くことへの注意と、考えを消化する大切さを説きます。",
+      "en": "Seneca cautions against restless reading and encourages digesting ideas."
+    },
+    "definition": {
+      "ja": "多くの本を急いで渡り歩くことへの注意と、考えを消化する大切さを説きます。",
+      "en": "Seneca cautions against restless reading and encourages digesting ideas."
+    },
+    "historical_context": {
+      "ja": "ローマのストア派思想家による倫理的な書簡です。",
+      "en": "Ethical letters by a Roman Stoic philosopher."
+    },
+    "application": {
+      "ja": "読んだ内容から一つ選び、自分の言葉で説明します。",
+      "en": "Choose one idea from a reading and explain it in your own words."
+    },
+    "interpretation": {
+      "ja": "理解を確かめるために読み返す方法があります。",
+      "en": "Rereading can help test understanding."
+    },
+    "limitations": {
+      "ja": "幅広い探索が役立つ段階もあります。",
+      "en": "Broad exploration can also be useful."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.s-friend",
+    "concept_id": "public.s-friend",
+    "domain": "classics",
+    "tradition": "Moral Letters to Lucilius",
+    "author": "Seneca",
+    "source_type": "classical_primary",
+    "publication_title": "Moral Letters to Lucilius",
+    "source_reference": "Letter 3",
+    "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_3",
+    "localized_terms": {
+      "ja": [
+        "信頼と友情",
+        "Seneca"
+      ],
+      "en": [
+        "Trust and friendship",
+        "Moral Letters to Lucilius"
+      ]
+    },
+    "title": {
+      "ja": "信頼と友情",
+      "en": "Trust and friendship"
+    },
+    "summary": {
+      "ja": "友を選ぶ判断と、信頼した友との率直な交流を考えます。",
+      "en": "Seneca considers how to choose a friend and speak openly once trust is established."
+    },
+    "definition": {
+      "ja": "友を選ぶ判断と、信頼した友との率直な交流を考えます。",
+      "en": "Seneca considers how to choose a friend and speak openly once trust is established."
+    },
+    "historical_context": {
+      "ja": "ローマのストア派思想家による倫理的な書簡です。",
+      "en": "Ethical letters by a Roman Stoic philosopher."
+    },
+    "application": {
+      "ja": "相談する前に、共有してよい情報の範囲を決めます。",
+      "en": "Decide what you are comfortable sharing before confiding."
+    },
+    "interpretation": {
+      "ja": "信頼の形成には判断と相互性が関わります。",
+      "en": "Trust involves judgment and reciprocity."
+    },
+    "limitations": {
+      "ja": "相手との境界や守秘にも配慮します。",
+      "en": "Respect boundaries and confidentiality."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.s-sharing",
+    "concept_id": "public.s-sharing",
+    "domain": "classics",
+    "tradition": "Moral Letters to Lucilius",
+    "author": "Seneca",
+    "source_type": "classical_primary",
+    "publication_title": "Moral Letters to Lucilius",
+    "source_reference": "Letter 6",
+    "source_url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_6",
+    "localized_terms": {
+      "ja": [
+        "学びを分かち合う",
+        "Seneca"
+      ],
+      "en": [
+        "Sharing learning",
+        "Moral Letters to Lucilius"
+      ]
+    },
+    "title": {
+      "ja": "学びを分かち合う",
+      "en": "Sharing learning"
+    },
+    "summary": {
+      "ja": "学んだことを友人と共有する喜びと、共に成長する関係を語ります。",
+      "en": "Seneca values sharing learning with a friend and growing together."
+    },
+    "definition": {
+      "ja": "学んだことを友人と共有する喜びと、共に成長する関係を語ります。",
+      "en": "Seneca values sharing learning with a friend and growing together."
+    },
+    "historical_context": {
+      "ja": "ローマのストア派思想家による倫理的な書簡です。",
+      "en": "Ethical letters by a Roman Stoic philosopher."
+    },
+    "application": {
+      "ja": "学んだ考えを一つ説明し、相手の感想を聞きます。",
+      "en": "Share one idea and listen to the other person's response."
+    },
+    "interpretation": {
+      "ja": "対話は理解の偏りに気づく機会になります。",
+      "en": "Dialogue can reveal gaps in understanding."
+    },
+    "limitations": {
+      "ja": "相手が話を聞ける時機を選びます。",
+      "en": "Choose a time when the listener is available."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.z-limits",
+    "concept_id": "public.z-limits",
+    "domain": "classics",
+    "tradition": "Zhuangzi",
+    "author": "Zhuangzi",
+    "source_type": "classical_primary",
+    "publication_title": "Zhuangzi",
+    "source_reference": "Inner chapter 3, Nourishing Life",
+    "source_url": "https://ctext.org/zhuangzi/nourishing-the-lord-of-life",
+    "localized_terms": {
+      "ja": [
+        "知識と生の限り",
+        "Zhuangzi"
+      ],
+      "en": [
+        "Limits of inquiry",
+        "Zhuangzi"
+      ]
+    },
+    "title": {
+      "ja": "知識と生の限り",
+      "en": "Limits of inquiry"
+    },
+    "summary": {
+      "ja": "限りある生と限りない知を対比して、追求の仕方を問います。",
+      "en": "The chapter contrasts finite life with boundless knowledge, questioning relentless pursuit."
+    },
+    "definition": {
+      "ja": "限りある生と限りない知を対比して、追求の仕方を問います。",
+      "en": "The chapter contrasts finite life with boundless knowledge, questioning relentless pursuit."
+    },
+    "historical_context": {
+      "ja": "複数の時代の思想を含む道家の古典です。",
+      "en": "A Daoist classic containing material from several periods."
+    },
+    "application": {
+      "ja": "調べ物に使う時間を決め、必要な問いを絞ります。",
+      "en": "Set a research time budget and narrow the question."
+    },
+    "interpretation": {
+      "ja": "学ぶ目的と負担を併せて考える視点です。",
+      "en": "Consider both the purpose and cost of inquiry."
+    },
+    "limitations": {
+      "ja": "探究そのものを避ける理由にはなりません。",
+      "en": "This need not discourage inquiry itself."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  },
+  {
+    "id": "public.z-craft",
+    "concept_id": "public.z-craft",
+    "domain": "classics",
+    "tradition": "Zhuangzi",
+    "author": "Zhuangzi",
+    "source_type": "classical_primary",
+    "publication_title": "Zhuangzi",
+    "source_reference": "Inner chapter 3, Cook Ding",
+    "source_url": "https://ctext.org/zhuangzi/nourishing-the-lord-of-life",
+    "localized_terms": {
+      "ja": [
+        "技と対象への理解",
+        "Zhuangzi"
+      ],
+      "en": [
+        "Skill and understanding",
+        "Zhuangzi"
+      ]
+    },
+    "title": {
+      "ja": "技と対象への理解",
+      "en": "Skill and understanding"
+    },
+    "summary": {
+      "ja": "料理人の逸話で、経験を通じて対象の構造に沿う技を描きます。",
+      "en": "The cook's story depicts skill developed through attending to the structure of the task."
+    },
+    "definition": {
+      "ja": "料理人の逸話で、経験を通じて対象の構造に沿う技を描きます。",
+      "en": "The cook's story depicts skill developed through attending to the structure of the task."
+    },
+    "historical_context": {
+      "ja": "複数の時代の思想を含む道家の古典です。",
+      "en": "A Daoist classic containing material from several periods."
+    },
+    "application": {
+      "ja": "慣れた作業を観察し、無理が生じる箇所を見つけます。",
+      "en": "Observe a familiar task and identify where strain arises."
+    },
+    "interpretation": {
+      "ja": "対象をよく知ることが効率と慎重さを支えると読めます。",
+      "en": "Understanding a task can support both fluency and care."
+    },
+    "limitations": {
+      "ja": "熟練には練習と安全な環境が必要です。",
+      "en": "Skill requires practice and safe conditions."
+    },
+    "verification_status": "reference_identified",
+    "license_information": "Original commentary; linked editions have separate terms."
+  }
+]
