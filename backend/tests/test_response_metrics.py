@@ -5,7 +5,7 @@ from app.gateway import PROVIDERS, OutputLimitReached
 
 def test_response_time_persists_and_is_deleted(tmp_path, monkeypatch):
     monkeypatch.setattr(main, "DB", tmp_path / "metrics.db")
-    async def fake(self, model, messages):
+    async def fake(self, model, messages, *, mode=None, web_context=None):
         yield "A perspective", {"input": 2, "output": 3}
     monkeypatch.setattr(type(PROVIDERS["ollama"]), "stream", fake)
     with TestClient(main.app) as client:
@@ -23,7 +23,7 @@ def test_response_time_persists_and_is_deleted(tmp_path, monkeypatch):
 
 def test_partial_answer_is_saved_and_marked(tmp_path, monkeypatch):
     monkeypatch.setattr(main, "DB", tmp_path / "partial.db")
-    async def fake(self, model, messages):
+    async def fake(self, model, messages, *, mode=None, web_context=None):
         yield "Partial answer", {"output": 8192}
         raise OutputLimitReached()
     monkeypatch.setattr(type(PROVIDERS["ollama"]), "stream", fake)
@@ -71,7 +71,7 @@ def test_continuation_appends_to_original_answer(tmp_path, monkeypatch):
 def test_failed_continuation_preserves_partial_answer(tmp_path, monkeypatch):
     monkeypatch.setattr(main, "DB", tmp_path / "retry.db")
     calls = []
-    async def fake(self, model, messages):
+    async def fake(self, model, messages, *, mode=None, web_context=None):
         calls.append(1)
         if len(calls) == 1:
             yield "Partial", {}
