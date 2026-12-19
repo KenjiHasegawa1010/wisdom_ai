@@ -24,7 +24,7 @@ def select_sources(payload):
         parsed = urlparse(url)
         if parsed.scheme != "https" or not parsed.hostname or parsed.username or url in seen:
             continue
-        excerpt = plain(item.get("description"), 1600)
+        excerpt = plain(item.get("description"), 800)
         if not excerpt:
             continue
         seen.add(url)
@@ -37,7 +37,7 @@ def select_sources(payload):
     checked = datetime.now(timezone.utc).isoformat()
     return [{"id": f"web.{i}", "title": s["title"], "url": s["url"],
              "excerpt": s["excerpt"], "retrieved_at": checked}
-            for i, s in enumerate(sources[:5], 1)]
+            for i, s in enumerate(sources[:4], 1)]
 
 
 async def retrieve(query, language="auto"):

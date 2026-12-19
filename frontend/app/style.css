@@ -264,3 +264,18 @@ main{min-height:0;overflow-y:auto;overscroll-behavior:contain}
 
 .brand-icon{display:block;width:40px;height:40px;object-fit:contain;flex-shrink:0}
 @media(max-width:760px){.brand-icon{width:32px;height:32px}}
+
+/* Readable spacing for generated Markdown answers. */
+.answer-card .content { padding-top: 12px; line-height: 1.85; }
+.content p { margin: 0 0 0.85em; }
+.content h1, .content h2, .content h3 { color: #29483b; font-weight: 700; margin: 1.25em 0 0.45em; }
+.content h1 { font-size: 1.3em; }
+.content h2 { font-size: 1.16em; }
+.content h3 { font-size: 1.06em; }
+.content > :first-child { margin-top: 0; }
+.content > :last-child { margin-bottom: 0; }
+.content ul, .content ol { padding-left: 1.6em; margin: 0.5em 0 1em; }
+.content li + li { margin-top: 0.3em; }
+.content blockquote { margin: 0.8em 0; padding: 0.35em 1em; border-left: 3px solid #9eb6a4; background: #f3f7f2; }
+.content blockquote p:last-child { margin-bottom: 0; }
+.content a { text-decoration: underline; text-underline-offset: 0.15em; }

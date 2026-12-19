@@ -9,6 +9,32 @@ load_dotenv(Path(__file__).resolve().parents[2] / ".env", override=False)
 
 MAX_OUTPUT_TOKENS = 8192
 
+
+def ollama_output_limit():
+    """Read the local generation budget without changing cloud provider limits."""
+    try:
+        value = int(os.getenv("OLLAMA_MAX_OUTPUT_TOKENS", "16384"))
+    except ValueError:
+        return 16384
+    return max(1024, min(value, 65536))
+
+
+def ollama_web_context_limit():
+    """Context window for Ollama calls that include web search."""
+    try:
+        value = int(os.getenv("OLLAMA_WEB_CONTEXT_TOKENS", "32768"))
+    except ValueError:
+        return 32768
+    return max(8192, min(value, 131072))
+
+
+def ollama_thinking_level(model, mode):
+    # Named thinking levels are supported by GPT-OSS. Other models retain
+    # their Ollama defaults, including models with boolean-only controls.
+    if re.search(r"(?:^|/)gpt-oss(?=[:/@-]|$)", model, re.IGNORECASE):
+        return "medium" if mode == "deep" else "low"
+    return None
+
 class OutputLimitReached(RuntimeError):
     """The provider stopped because its output budget was exhausted."""
 
@@ -70,13 +96,22 @@ class Provider:
                 result.append(item)
         return result
 
-    def request(self, model, messages):
+    def request(self, model, messages, mode="standard", web_context=False):
         if not re.fullmatch(r"[a-zA-Z0-9_.:/@-]{1,180}", model) or ".." in model:
             raise ValueError("Invalid model ID")
         if self.name == "sakana" and model != "sakana-namazu":
             raise ValueError("Unsupported Sakana model")
         if self.kind == "ollama":
-            return self.base + "/api/chat", {"model": model, "messages": messages, "stream": True, "options": {"num_predict": MAX_OUTPUT_TOKENS}}
+            body = {"model": model, "messages": messages, "stream": True,
+                    "options": {"num_predict": ollama_output_limit()}}
+            if web_context:
+                context = ollama_web_context_limit()
+                body["options"]["num_ctx"] = context
+                body["options"]["num_predict"] = min(ollama_output_limit(), context // 2)
+            thinking = ollama_thinking_level(model, mode)
+            if thinking is not None:
+                body["think"] = thinking
+            return self.base + "/api/chat", body
         if self.kind == "anthropic":
             system = "\n".join(m["content"] for m in messages if m["role"] == "system")
             return self.base + "/messages", {"model": model, "system": system,
@@ -112,10 +147,10 @@ class Provider:
         return (choices[0].get("delta", {}).get("content") or "") if choices else "", {
             "input": u.get("prompt_tokens"), "output": u.get("completion_tokens"), "cost": u.get("cost")}
 
-    async def stream(self, model, messages):
+    async def stream(self, model, messages, mode="standard", web_context=False):
         if not self.configured:
             raise ValueError("Provider is not configured")
-        url, body = self.request(model, messages)
+        url, body = self.request(model, messages, mode, web_context)
         limited = False
         async with httpx.AsyncClient(timeout=httpx.Timeout(180, connect=10), follow_redirects=False) as client:
             async with client.stream("POST", url, headers=self.headers(), json=body) as response:

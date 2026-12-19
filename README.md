@@ -32,6 +32,20 @@ Open **AI and answer settings**, select a service and model, and use **Check con
 
 Local models can take time, especially on smaller PCs. Deep Thinking makes an additional generation request and can take longer or cost more with cloud services. AI answers may contain errors or bias.
 
+### Ollama generation and thinking
+
+Ollama requests use a default generation limit of 16,384 tokens per call. To change it, set `OLLAMA_MAX_OUTPUT_TOKENS` in the project’s `.env` file and restart Wisdom AI. Values are bounded to 1,024–65,536. Larger limits may take longer and need more memory. Cloud provider limits are unchanged.
+
+For models named `gpt-oss` (including tags and namespaced variants), Standard requests low thinking effort and Deep Thinking requests medium. Deep Thinking still makes two generation calls. Other Ollama models retain their default thinking behavior. Custom aliases without the GPT-OSS name also retain the default. Use a recent Ollama version that supports named thinking levels. See [Ollama thinking controls](https://docs.ollama.com/capabilities/thinking).
+
+## How answers are presented
+
+Wisdom AI aims to start with a direct takeaway. Simple questions may receive a short answer. More complex consultations may include a few relevant perspectives, the reasons behind a suggestion, important trade-offs, and one to three practical steps. The structure varies with the question.
+
+Relevant classical ideas are connected to present-day situations when useful. Historical teachings, modern applications, research findings, and value judgments may differ. Check the cited work and links when a claim matters. Sources and interpretations can be incomplete or mistaken.
+
+Try asking “How can I give constructive feedback to a colleague?” and then add a constraint such as “We have only ten minutes.” Compare how the suggestions change. For sensitive decisions, seek qualified advice where appropriate.
+
 ## Learning and trade-offs
 
 | Strength | What to consider |
@@ -61,3 +75,7 @@ See [contributing](CONTRIBUTING.md) for development commands and [the publicatio
 See [security](SECURITY.md) and [licensing and provenance](THIRD_PARTY_NOTICES.md). Project-authored materials are offered under [MIT](LICENSE) to the extent of the contributors' rights. Dependencies and linked editions retain their own terms.
 
 [Changelog](CHANGELOG.md)
+
+### Web search context
+
+When Web search is enabled, Wisdom AI sends up to four 800-character excerpts, two local references and up to eight recent messages (12,000 characters total). For Ollama, the web-request context window defaults to 32,768 tokens. Set OLLAMA_WEB_CONTEXT_TOKENS in .env to 8,192–131,072 and restart Wisdom AI to change it. The output budget for these calls is at most half the context window. Larger windows use more memory. Actual limits depend on the model and Ollama; very long questions can still exceed the window.
