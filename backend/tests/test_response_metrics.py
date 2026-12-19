@@ -39,7 +39,7 @@ def test_partial_answer_is_saved_and_marked(tmp_path, monkeypatch):
 def test_continuation_appends_to_original_answer(tmp_path, monkeypatch):
     monkeypatch.setattr(main, "DB", tmp_path / "continuation.db")
     calls = []
-    async def fake(self, model, messages):
+    async def fake(self, model, messages, *, mode=None, web_context=None):
         calls.append(messages)
         if len(calls) == 1:
             yield "First part", {}
