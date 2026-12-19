@@ -12,7 +12,7 @@ def client(tmp_path, monkeypatch):
         yield client
 
 def test_conversation_stream(client, monkeypatch):
-    async def fake(self, model, messages):
+    async def fake(self, model, messages, *, mode=None, web_context=None):
         yield "A useful perspective", {"input": 10, "output": 5}
     monkeypatch.setattr(type(PROVIDERS["ollama"]), "stream", fake)
     r = client.post("/chat", json={"provider":"ollama","model":"test","content":"Help me decide"})
@@ -27,7 +27,7 @@ def test_conversation_stream(client, monkeypatch):
 
 def test_deep_two_calls(client, monkeypatch):
     calls = []
-    async def fake(self, model, messages):
+    async def fake(self, model, messages, *, mode=None, web_context=None):
         calls.append(model)
         yield "Summary", {"input": 1, "output": 2}
     monkeypatch.setattr(type(PROVIDERS["ollama"]), "stream", fake)
@@ -56,7 +56,7 @@ def test_knowledge():
 
 def test_tone_selection(client, monkeypatch):
     prompts = []
-    async def fake(self, model, messages):
+    async def fake(self, model, messages, *, mode=None, web_context=None):
         prompts.append(messages[0]["content"])
         yield "Response", {}
     monkeypatch.setattr(type(PROVIDERS["ollama"]), "stream", fake)

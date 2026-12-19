@@ -5,7 +5,7 @@ from app.gateway import PROVIDERS
 def test_answer_language(tmp_path, monkeypatch):
     monkeypatch.setattr(main, "DB", tmp_path / "language.db")
     captured = []
-    async def fake(self, model, messages):
+    async def fake(self, model, messages, *, mode=None, web_context=None):
         captured.extend(messages)
         yield "こんにちは", {}
     monkeypatch.setattr(type(PROVIDERS["ollama"]), "stream", fake)

@@ -14,7 +14,7 @@ def test_web_search_opt_in_and_sources(tmp_path, monkeypatch):
         async def retrieve(query, language):
             return [{"id":"web.1","title":"Research","url":"https://example.edu/article",
                      "excerpt":"A useful finding","retrieved_at":"2026-12-17T00:00:00+00:00"}]
-        async def stream(self, model, messages):
+        async def stream(self, model, messages, *, mode=None, web_context=None):
             assert "A useful finding" in messages[0]["content"]
             yield "Answer [web.1]", {}
         monkeypatch.setattr(web_research, "retrieve", retrieve)

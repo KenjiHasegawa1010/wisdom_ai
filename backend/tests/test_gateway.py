@@ -49,9 +49,14 @@ def test_output_limit_detected(monkeypatch, name, wire):
     p = PROVIDERS[name]
     if p.key_env:
         monkeypatch.setenv(p.key_env, "test-only")
+    monkeypatch.setenv("OLLAMA_MAX_OUTPUT_TOKENS", "16384")
     _, body = p.request("sakana-namazu" if name == "sakana" else "test", [])
-    assert (body.get("max_tokens") or body.get("options", {}).get("num_predict")
-            or body.get("generationConfig", {}).get("maxOutputTokens")) == MAX_OUTPUT_TOKENS
+    if name == "ollama":
+        assert body["options"]["num_predict"] == 16384
+    elif name == "gemini":
+        assert body["generationConfig"]["maxOutputTokens"] == MAX_OUTPUT_TOKENS
+    else:
+        assert body["max_tokens"] == MAX_OUTPUT_TOKENS
     original = httpx.AsyncClient
     monkeypatch.setattr(httpx, "AsyncClient", lambda **kw: original(
         transport=httpx.MockTransport(lambda request: httpx.Response(200, text=wire)), **kw))
