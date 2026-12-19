@@ -123,7 +123,7 @@ export default function Home(){
   }
  }
  const modelOptions:Model[]=provider==="ollama"
-  ?[...installedModels,...localCatalog.filter(id=>!installedModels.some(m=>m.id===id)).map(id=>({id}))]
+  ?[...installedModels,...localCatalog.filter(id=>!installedModels.some(m=>m.id===id)).map(id=>({id}))].sort((a,b)=>a.id.localeCompare(b.id,"en",{sensitivity:"base",numeric:true}))
   :provider==="openrouter"&&!installedModels.some(m=>m.id==="openrouter/free")
    ?[{id:"openrouter/free"},...installedModels]:installedModels;
  async function downloadModel(){
