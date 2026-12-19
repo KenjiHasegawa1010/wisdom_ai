@@ -16,6 +16,15 @@ def test_stream_decoding(monkeypatch, name, wire, expected):
     for p in PROVIDERS.values():
         if p.key_env:
             monkeypatch.setenv(p.key_env, "test-only")
+    endings = {
+        "ollama": '{"done":true}\n',
+        "openai": "",
+        "openrouter": 'data: {"choices":[{"finish_reason":"stop"}]}\n\n',
+        "anthropic": 'data: {"type":"message_stop"}\n\n',
+        "gemini": 'data: {"candidates":[{"finishReason":"STOP"}]}\n\n',
+        "sakana": 'data: {"choices":[{"finish_reason":"stop"}]}\n\n',
+    }
+    wire += endings[name]
     original = httpx.AsyncClient
     def factory(**kwargs):
         return original(transport=httpx.MockTransport(lambda request: httpx.Response(200, text=wire)), **kwargs)
@@ -64,4 +73,27 @@ def test_output_limit_detected(monkeypatch, name, wire):
         async for _ in p.stream("sakana-namazu" if name == "sakana" else "test", []):
             pass
     with pytest.raises(OutputLimitReached):
+        asyncio.run(run())
+
+
+@pytest.mark.parametrize("name", ["ollama", "openai", "openrouter", "anthropic", "gemini", "sakana"])
+def test_unfinished_stream_is_not_reported_as_complete(monkeypatch, name):
+    provider = PROVIDERS[name]
+    if provider.key_env:
+        monkeypatch.setenv(provider.key_env, "test-only")
+    if name == "ollama":
+        wire = '{"message":{"content":"partial"}}\n'
+    elif name == "anthropic":
+        wire = 'data: {"type":"content_block_delta","delta":{"text":"partial"}}\n\n'
+    elif name == "gemini":
+        wire = 'data: {"candidates":[{"content":{"parts":[{"text":"partial"}]}}]}\n\n'
+    else:
+        wire = 'data: {"choices":[{"delta":{"content":"partial"}}]}\n\n'
+    client_type = httpx.AsyncClient
+    monkeypatch.setattr(httpx, "AsyncClient", lambda **kw: client_type(
+        transport=httpx.MockTransport(lambda request: httpx.Response(200, text=wire)), **kw))
+    async def run():
+        async for _ in provider.stream("sakana-namazu" if name == "sakana" else "test", []):
+            pass
+    with pytest.raises(RuntimeError, match="ended before completion"):
         asyncio.run(run())

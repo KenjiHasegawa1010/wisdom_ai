@@ -77,3 +77,23 @@ def test_one_source_can_fail(monkeypatch):
     sources = asyncio.run(web_research.retrieve("learning", "en"))
     assert len(sources) == 1
     assert sources[0]["url"].startswith("https://en.wikipedia.org/")
+
+
+def test_unknown_conversation_does_not_send_web_query(tmp_path, monkeypatch):
+    monkeypatch.setattr(main, "DB", tmp_path / "missing.db")
+    async def retrieve(query, language):
+        raise AssertionError("Web search must not run for an unknown conversation")
+    monkeypatch.setattr(web_research, "retrieve", retrieve)
+    with TestClient(main.app) as client:
+        response = client.post("/chat", json={"provider":"ollama","model":"test","content":"private",
+                                               "conversation_id":"missing","web_search":True})
+        assert response.status_code == 404
+
+
+def test_malformed_web_urls_are_skipped():
+    sources = web_research.select_sources({"web":{"results":[
+        {"url":"https://[broken","description":"bad"},
+        {"url":"https://example.org:bad","description":"bad"},
+        {"url":"https://user@example.org","description":"bad"},
+        {"url":"https://example.org/good","description":"good"}]}})
+    assert [source["url"] for source in sources] == ["https://example.org/good"]

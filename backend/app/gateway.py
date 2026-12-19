@@ -35,6 +35,18 @@ def ollama_thinking_level(model, mode):
         return "medium" if mode == "deep" else "low"
     return None
 
+def stream_finished(kind, obj):
+    """Recognize an explicit provider completion event."""
+    if kind == "ollama":
+        return obj.get("done") is True
+    if kind == "anthropic":
+        return obj.get("type") == "message_stop" or bool(obj.get("delta", {}).get("stop_reason"))
+    if kind == "gemini":
+        return any(c.get("finishReason") not in (None, "", "FINISH_REASON_UNSPECIFIED")
+                   for c in obj.get("candidates", []))
+    return any(c.get("finish_reason") for c in obj.get("choices", []))
+
+
 class OutputLimitReached(RuntimeError):
     """The provider stopped because its output budget was exhausted."""
 
@@ -152,6 +164,7 @@ class Provider:
             raise ValueError("Provider is not configured")
         url, body = self.request(model, messages, mode, web_context)
         limited = False
+        finished = False
         async with httpx.AsyncClient(timeout=httpx.Timeout(180, connect=10), follow_redirects=False) as client:
             async with client.stream("POST", url, headers=self.headers(), json=body) as response:
                 if response.is_error:
@@ -166,14 +179,18 @@ class Provider:
                             continue
                         raw = line[5:].strip()
                         if raw == "[DONE]":
+                            finished = True
                             break
                         obj = json.loads(raw)
                     if "error" in obj or obj.get("type") == "error":
                         raise RuntimeError("Provider stream error")
+                    finished = finished or stream_finished(self.kind, obj)
                     limited = limited or output_limited(self.kind, obj)
                     yield self.decode(obj)
         if limited:
             raise OutputLimitReached("Provider output limit reached")
+        if not finished:
+            raise RuntimeError("Provider stream ended before completion")
 
 PROVIDERS = {p.name: p for p in [
     Provider("ollama", (os.getenv("OLLAMA_BASE_URL") or "http://127.0.0.1:11434").rstrip("/"), kind="ollama"),

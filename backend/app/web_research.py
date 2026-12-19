@@ -21,14 +21,22 @@ def select_sources(payload):
     sources, seen = [], set()
     for item in results:
         url = str(item.get("url") or "")
-        parsed = urlparse(url)
-        if parsed.scheme != "https" or not parsed.hostname or parsed.username or url in seen:
+        if len(url) > 2048 or any(char.isspace() or ord(char) < 32 for char in url):
+            continue
+        try:
+            parsed = urlparse(url)
+            host = parsed.hostname
+            parsed.port  # Validate malformed ports as well as bracketed hosts.
+        except ValueError:
+            continue
+        if (parsed.scheme != "https" or not host or parsed.username is not None
+                or parsed.password is not None or url in seen):
             continue
         excerpt = plain(item.get("description"), 800)
         if not excerpt:
             continue
         seen.add(url)
-        host = parsed.hostname.lower()
+        host = host.lower()
         preferred = any(host == d or host.endswith("." + d) for d in
                         ("edu", "gov", "ac.jp", "go.jp", "stanford.edu", "nih.gov"))
         sources.append({"title": plain(item.get("title"), 300), "url": url,

@@ -86,3 +86,22 @@ def test_failed_continuation_preserves_partial_answer(tmp_path, monkeypatch):
         client.post("/chat", json={**body,"conversation_id":cid,"continue_response":True})
         rows = client.get("/conversations/" + cid).json()
         assert len(rows) == 2 and rows[-1]["content"] == "Partial" and rows[-1]["truncated"]
+
+
+def test_deep_analysis_limit_still_generates_final_answer(tmp_path, monkeypatch):
+    monkeypatch.setattr(main, "DB", tmp_path / "deep-limit.db")
+    calls = []
+    async def fake(self, model, messages, *, mode=None, web_context=None):
+        calls.append(messages.copy())
+        if len(calls) == 1:
+            yield "A partial summary", {"output": 10}
+            raise OutputLimitReached()
+        yield "Final answer", {}
+    monkeypatch.setattr(type(PROVIDERS["ollama"]), "stream", fake)
+    with TestClient(main.app) as client:
+        response = client.post("/chat", json={"provider":"ollama","model":"test","content":"Hello","mode":"deep"})
+        events = [json.loads(x[6:]) for x in response.text.splitlines() if x.startswith("data: ")]
+        assert events[-1]["done"]
+        assert len(calls) == 2 and "A partial summary" in calls[1][-1]["content"]
+        usage = client.get("/usage").json()
+        assert any(row["request_type"] == "analysis" and row["status"] == "truncated" for row in usage)
