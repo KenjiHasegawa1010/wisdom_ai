@@ -64,7 +64,7 @@ Cloud requests send conversation content to the selected provider. Optional web 
 
 ## Reference library and logo
 
-[The reference library](knowledge/README.md) contains 62 bilingual explanations. Interpretations and suggested applications are distinguished from source passages. Linked editions and translations have their own terms.
+[The reference library](knowledge/README.md) contains 150 bilingual explanations. Interpretations and suggested applications are distinguished from source passages. Linked editions and translations have their own terms.
 
 The header logo and launcher icon use the same geometric design. Run `python scripts/generate_icon.py` to regenerate the PNG and ICO assets.
 
@@ -79,3 +79,12 @@ See [security](SECURITY.md) and [licensing and provenance](THIRD_PARTY_NOTICES.m
 ### Web search context
 
 When Web search is enabled, Wisdom AI sends up to four 800-character excerpts, two local references and up to eight recent messages (12,000 characters total). For Ollama, the web-request context window defaults to 32,768 tokens. Set OLLAMA_WEB_CONTEXT_TOKENS in .env to 8,192–131,072 and restart Wisdom AI to change it. The output budget for these calls is at most half the context window. Larger windows use more memory. Actual limits depend on the model and Ollama; very long questions can still exceed the window.
+
+<!-- wisdom-ai-knowledge-2026-12:start -->
+### Updated reference library
+
+- **150 bilingual reference records** across 19 domains: classical philosophy, ethics, psychology, education, and practical work/life perspectives.
+- Source synopsis, definition, interpretation, application, limitations and provenance are distinguished.
+- Source review: 137 named passages checked, 12 abstracts checked, 1 other source or bibliographic review stages. Publication rights, specialist review and live LLM answer validation remain separate tasks.
+- The application continues to load the single `knowledge/records.json` file. The runtime retrieval algorithm is unchanged.
+<!-- wisdom-ai-knowledge-2026-12:end -->

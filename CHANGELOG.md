@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+
+- Expand the bilingual knowledge library to 150 records; refine summaries, definitions, provenance, retrieval terms and validation documentation.
 - Bound web excerpts and recent history and configure the Ollama web context window.
 
 - Add bilingual setup guidance for missing models, API keys, and connection issues.
